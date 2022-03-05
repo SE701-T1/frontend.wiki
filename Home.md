@@ -4,4 +4,5 @@ This documentation is the main source of information about the project such as a
 
 | Topic | Description |
 | ----- | ----------- |
+| Team Members | Information about the team. |
 | [Meeting Minutes](./Meeting-Minutes) | Notes from all of our group meetings. |
