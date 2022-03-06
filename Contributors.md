@@ -11,3 +11,4 @@ This page contains information about all contributors of this project.
 | Jenny (Tyler) Wang | [dogeliness](https://github.com/dogeliness) | jwan553 |
 | Flynn Fromont | [ff-dev-45](https://github.com/ff-dev-45) | ffro805 |
 | Shreya Singaraju | [shreyasingaraju](https://github.com/shreyasingaraju) | ssin733 |
+| Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720|
