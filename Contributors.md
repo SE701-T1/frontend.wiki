@@ -8,3 +8,4 @@ This page contains information about all contributors of this project.
 | Dhvani Shah | [dshah1901](https://github.com/dshah1901) | dsha439 |
 | Nicholas Bates | [NicholasBatesNZ](https://github.com/NicholasBatesNZ/) | nbat773 |
 | SV Singh | [sv-singh](https://github.com/sv-singh/) | ssin610|
+| Jenny (Tyler) Wang | [dogeliness](https://github.com/dogeliness) | jwan553 |
