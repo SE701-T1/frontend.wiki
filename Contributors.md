@@ -10,3 +10,4 @@ This page contains information about all contributors of this project.
 | SV Singh | [sv-singh](https://github.com/sv-singh/) | ssin610|
 | Jenny (Tyler) Wang | [dogeliness](https://github.com/dogeliness) | jwan553 |
 | Flynn Fromont | [ff-dev-45](https://github.com/ff-dev-45) | ffro805 |
+| Shreya Singaraju | [shreyasingaraju](https://github.com/shreyasingaraju) | ssin733 |
