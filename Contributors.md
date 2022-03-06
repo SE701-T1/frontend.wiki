@@ -6,3 +6,4 @@ This page contains information about all contributors of this project.
 | Arathi Biju | [arathibiju](https://github.com/arathibiju) | abij996 |
 | Jafar Maash | [jafarmaash](https://github.com/jafarmaash) | jmaa831 |
 | Dhvani Shah | [dshah1901](https://github.com/dshah1901) | dsha439 |
+| Nicholas Bates | [NicholasBatesNZ](https://github.com/NicholasBatesNZ/) | nbat773 |
