@@ -12,3 +12,4 @@ This page contains information about all contributors of this project.
 | Flynn Fromont | [ff-dev-45](https://github.com/ff-dev-45) | ffro805 |
 | Shreya Singaraju | [shreyasingaraju](https://github.com/shreyasingaraju) | ssin733 |
 | Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720|
+| Yulia Pechorina | [uoa-ypec413](https://github.com/uoa-ypec413) | ypec413|
