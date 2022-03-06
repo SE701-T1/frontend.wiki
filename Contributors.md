@@ -15,3 +15,4 @@ This page contains information about all contributors of this project.
 | Yulia Pechorina | [uoa-ypec413](https://github.com/uoa-ypec413) | ypec413|
 | Kirsty Gong| [KirstyGong](https://github.com/KirstyGong) | jgon801|
 | Eric Stuart | [ejstuart](https://github.com/ejstuart) | estu836|
+| Thomas Holster| [ThomasHolsterUOA](https://github.com/ThomasHolsterUOA) | thol600|
