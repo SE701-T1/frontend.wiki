@@ -7,3 +7,4 @@ This page contains information about all contributors of this project.
 | Jafar Maash | [jafarmaash](https://github.com/jafarmaash) | jmaa831 |
 | Dhvani Shah | [dshah1901](https://github.com/dshah1901) | dsha439 |
 | Nicholas Bates | [NicholasBatesNZ](https://github.com/NicholasBatesNZ/) | nbat773 |
+| SV Singh | [sv-singh](https://github.com/sv-singh/) | ssin610|
