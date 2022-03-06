@@ -13,3 +13,4 @@ This page contains information about all contributors of this project.
 | Shreya Singaraju | [shreyasingaraju](https://github.com/shreyasingaraju) | ssin733 |
 | Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720|
 | Yulia Pechorina | [uoa-ypec413](https://github.com/uoa-ypec413) | ypec413|
+| Kirsty Gong| [KirstyGong](https://github.com/KirstyGong) | jgon801|
