@@ -16,3 +16,4 @@ This page contains information about all contributors of this project.
 | Kirsty Gong| [KirstyGong](https://github.com/KirstyGong) | jgon801|
 | Eric Stuart | [ejstuart](https://github.com/ejstuart) | estu836|
 | Thomas Holster| [ThomasHolsterUOA](https://github.com/ThomasHolsterUOA) | thol600|
+| Raymond Li| [rayaway2020](https://github.com/rayaway2020) | rli948|
