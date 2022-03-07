@@ -18,3 +18,4 @@ This page contains information about all contributors of this project.
 | Thomas Holster| [ThomasHolsterUOA](https://github.com/ThomasHolsterUOA) | thol600|
 | Raymond Li| [rayaway2020](https://github.com/rayaway2020) | rli948|
 | Do Hyun Lee | [dlee432](https://github.com/dlee432) | dlee432 |
+| Pooja Patel | [uoa-ppat965](https://github.com/uoa-ppat965) | ppat965 |
