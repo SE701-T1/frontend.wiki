@@ -29,3 +29,8 @@ Once the match was found and the user choose the add buddy option given in the m
 1. Requires **a button to remove the buddy** in the chat box page and pop up for confirmation in order to remove it.
 2. Chat channels **on both sides will disappear**-archived chat can be left as future feature.
 3. Removed buddy **will no longer be paired** in the future.
+
+***
+Link to original ideas
+https://docs.google.com/document/d/1Xy1WGBLeTLcn2faMHSrpB8RTz4PJtEASQoQ4Nv9XfGs/edit
+
