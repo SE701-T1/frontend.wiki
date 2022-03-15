@@ -6,4 +6,4 @@ This documentation is the main source of information about the project such as a
 | ----- | ----------- |
 | [Contributors](./Contributors) | Information about project contributors. |
 | [Meeting Minutes](./Meeting-Minutes) | Notes from all of our group meetings. |
-| [Buddy Matching Algorithm](./Pairing) | Planning of pairing algorithm |
+| [Buddy Matching Algorithm](./Pairing-Algorithm) | Planning of pairing algorithm |
