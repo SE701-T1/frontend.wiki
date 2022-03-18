@@ -1,22 +1,49 @@
 This page contains information about all contributors of this project.
 
-| Name | GitHub Username | UPI |
-| ---- | --------------- | --- |
-| Shrey Tailor | [shreytailor](https://github.com/shreytailor) | stai259 |
-| Arathi Biju | [arathibiju](https://github.com/arathibiju) | abij996 |
-| Jafar Maash | [jafarmaash](https://github.com/jafarmaash) | jmaa831 |
-| Dhvani Shah | [dshah1901](https://github.com/dshah1901) | dsha439 |
-| Nicholas Bates | [NicholasBatesNZ](https://github.com/NicholasBatesNZ/) | nbat773 |
-| SV Singh | [sv-singh](https://github.com/sv-singh/) | ssin610|
-| Jenny (Tyler) Wang | [dogeliness](https://github.com/dogeliness) | jwan553 |
-| Flynn Fromont | [ff-dev-45](https://github.com/ff-dev-45) | ffro805 |
-| Shreya Singaraju | [shreyasingaraju](https://github.com/shreyasingaraju) | ssin733 |
-| Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720|
-| Yulia Pechorina | [uoa-ypec413](https://github.com/uoa-ypec413) | ypec413|
-| Kirsty Gong| [KirstyGong](https://github.com/KirstyGong) | jgon801|
-| Eric Stuart | [ejstuart](https://github.com/ejstuart) | estu836|
-| Thomas Holster| [ThomasHolsterUOA](https://github.com/ThomasHolsterUOA) | thol600|
-| Raymond Li| [rayaway2020](https://github.com/rayaway2020) | rli948|
-| Do Hyun Lee | [dlee432](https://github.com/dlee432) | dlee432 |
-| Pooja Patel | [uoa-ppat965](https://github.com/uoa-ppat965) | ppat965 |
-| Stephy Yu | [colaMeowSY](https://github.com/colaMeowSY) | yyu246 |
+**Timetable**
+
+| Name | GitHub Username | UPI | Specialization |
+| ---- | --------------- | --- | -------------- |
+| Arathi Biju | [arathibiju](https://github.com/arathibiju) | abij996 | Frontend |
+| Thomas Holster| [ThomasHolsterUOA](https://github.com/ThomasHolsterUOA) | thol600| Backend |
+| Do Hyun Lee | [dlee432](https://github.com/dlee432) | dlee432 | Backend |
+
+
+**Communication**
+
+| Name | GitHub Username | UPI | Specialization |
+| ---- | --------------- | --- | -------------- |
+| Eric Stuart (Lead) | [ejstuart](https://github.com/ejstuart) | estu836 | Backend |
+| Pooja Patel | [uoa-ppat965](https://github.com/uoa-ppat965) | ppat965 | Backend |
+| Nicholas Bates | [NicholasBatesNZ](https://github.com/NicholasBatesNZ/) | nbat773 | Backend |
+| Jenny (Tyler) Wang | [dogeliness](https://github.com/dogeliness) | jwan553 | Backend |
+
+
+**Pairing**
+
+| Name | GitHub Username | UPI | Specialization |
+| ---- | --------------- | --- | -------------- |
+| Flynn Fromont (Lead) | [ff-dev-45](https://github.com/ff-dev-45) | ffro805 | Backend |
+| Raymond Li| [rayaway2020](https://github.com/rayaway2020) | rli948| Backend |
+| Shreya Singaraju | [shreyasingaraju](https://github.com/shreyasingaraju) | ssin733 | Backend |
+
+
+**Messaging**
+
+| Name | GitHub Username | UPI | Specialization |
+| ---- | --------------- | --- | -------------- |
+| Kirsty Gong | [KirstyGong](https://github.com/KirstyGong) | jgon801| Frontend |
+| SV Singh | [sv-singh](https://github.com/sv-singh/) | ssin610| Frontend |
+| Stephy Yu | [colaMeowSY](https://github.com/colaMeowSY) | yyu246 | Frontend |
+| Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720| Frontend |
+
+
+**User**
+
+| Name | GitHub Username | UPI | Specialization |
+| ---- | --------------- | --- | -------------- |
+| Shrey Tailor (Lead) | [shreytailor](https://github.com/shreytailor) | stai259 | Frontend |
+| Dhvani Shah | [dshah1901](https://github.com/dshah1901) | dsha439 | Frontend |
+| Jafar Maash | [jafarmaash](https://github.com/jafarmaash) | jmaa831 | Backend |
+| Yulia Pechorina | [uoa-ypec413](https://github.com/uoa-ypec413) | ypec413| Backend |
+
