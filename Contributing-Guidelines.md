@@ -32,8 +32,5 @@ Pull requests should be created to merge all changes. The pull request form shou
 ## Code review process
 Team members in the relevant sub-team will review the code submitted for PR. Team members will review code for readability, style, bugs, test coverage and completion of acceptance criteria. The reviwers should also make ensure that the application works as expected, all prevoius tests pass, and new features have associated unit tests.
 
-## Code, commit message and branch name conventions
-(When linting and formatting is finalised add details here)
-
 ## Owners
 The different parts of the project are owned by different contributors. The owners of each sub-team should review PR's related to their area of the project. [insert links to owners files] 
