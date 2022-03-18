@@ -1,7 +1,3 @@
-# Contributing to the SE701 Team 1 Project
-
-Thank you for investing your time in contributing to our project! 
-
 ## Code of Conduct
 This project and everyone participating in it, follows our Code of Conduct (found in the root of this repository). By participating, you are also expected to uphold its standards and are subject to its enforcement guidelines.
 
