@@ -1,9 +1,3 @@
-## Code of Conduct
-This project and everyone participating in it, follows our Code of Conduct (found in the root of this repository). By participating, you are also expected to uphold its standards and are subject to its enforcement guidelines.
-
-## License
-By contributing, you agree that your contributions will be licensed under the MIT License.
-
 ## Getting started
 We use GitHub issues associated with each project to track the work associated with that project. Check the issue comments/labels to see whether someone else has indicated that they are working on it. If the issue has been assigned then it is not available to pick up. 
 
