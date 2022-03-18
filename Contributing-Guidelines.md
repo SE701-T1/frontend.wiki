@@ -26,6 +26,9 @@ This project uses the fork and pull workflow. For more details see [this video](
 7. Another team member must review and approve of the pull request.  
 8. Merge your changes
 
+### Commenting
+All hard-to-understand areas code area must be commented.
+
 ### PR Templates
 Pull requests should be created to merge all changes. The pull request form should auto fill with the template PR file. Other team members will review the proposed code and suggest changes as required. Discussions about the code should be kept to the relevant issue/PR so that all team members can see and benefit from it.
 
