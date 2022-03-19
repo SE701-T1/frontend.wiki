@@ -17,14 +17,14 @@ The labels available for issues fall under three categories: priority, status, t
 ### Suggested Workflow
 This project uses the fork and pull workflow. For more details see [this video](https://www.youtube.com/watch?v=nT8KGYVurIU).
 
-1. Fork and clone the main project repository 
+1. Fork and clone the main project repository. 
 2. Create a new branch off main when starting work on a new issue.
 3. Commit your changes in the feature branch in your local clone.
-4. Update your local repository with the most recent code from the main repository. Remember to rebase often
+4. Update your local repository with the most recent code from the main repository. Remember to rebase often.
 5. Test your changes (if applicable) – run all existing and new tests, and make sure the application works as expected. 
 6. Create a pull request. (See below sections for a template) 
 7. Another team member must review and approve the pull request.  
-8. Merge your changes
+8. Merge your changes.
 
 ### Commenting
 All hard-to-understand areas code area must be commented.
