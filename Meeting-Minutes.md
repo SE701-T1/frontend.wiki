@@ -95,6 +95,47 @@
     * Users team
 
 
+# 🗓️ 14th March (Communications Team)
+
+**Time:** 12:00pm - 01:00pm
+
+**📃 Agenda**
+
+* Discuss points from the Backend meeting
+* Discuss points from the Messaging team meeting or points for the messaging team
+* Discuss what needs to be done for communications
+* Discuss the experiences we have for task allocation
+* Allocate tasks
+
+**🖋️ Notes**
+
+* Issues to create and do
+* Use websocket class to enable the doc screen. Stomp maybe? JS library
+* Check messaging design on figma
+* Socket i/o - unique ID for rooms 
+* Will have a history bank which is a database, socket I/O library
+* Initially connection for all will be send back things you missed
+* Want 1 room per chat, anyone in the room can see chat.
+* Notification is out of scope (will need to store state of read)
+* Messages successfully sent will be read.
+* Planning what needs to be done
+* Write in JPA entities.
+* Will need a table to find all the people in room
+* Room concept:send message to all the people in room or send message through backend with ID (server handles for who to message)
+
+<img width="780" alt="image" src="https://user-images.githubusercontent.com/39754888/159106116-238f093a-f5df-4aea-93da-92b647b85e3f.png">
+<img width="778" alt="image" src="https://user-images.githubusercontent.com/39754888/159106131-e291a4d8-8dd3-4ca5-9d7b-53f95f87d9e4.png">
+
+**💻 Action Points**
+
+* Add communication Message if necessary (if socket io cannot have same functionality)
+* Assign Issues
+  * Setup socket I/O library to java project - Eric
+  * Setup data models + database - Tyler (Eric can help)
+  * Implement API specification - Pooja
+  * SendMessage + ReceiveMessage - Nicholas
+
+
 
 # 🗓️ 11th March (Backend Team)
 
