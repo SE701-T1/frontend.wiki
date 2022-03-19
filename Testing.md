@@ -1,4 +1,4 @@
-Testing is a significant part of assuring the quality and reliability of the software product delivered. There are two main formal testing methods used for front-end development: The Snapshot testing and the React Library testing. Both libraries are lightweight and make react testing easier.
+Testing is a significant part of assuring the quality and reliability of the software product delivered. For this project, there are two formal testing methods used for front-end development: The Snapshot testing and the React Library testing. Both libraries are lightweight and make react testing easier.
 
 ### Snapshot Testing
 The snapshot testing will take a snapshot and perform output comparisons on the rendered UI components in future executions. This will verify if the React components are rendered correctly, making sure the UI doesn’t change unexpectedly. For this project, Jest is used for snapshot testing.
