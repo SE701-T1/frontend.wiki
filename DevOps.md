@@ -15,9 +15,9 @@ The workflow is triggered on `pull_request` for the `main` branch only.
 The build gets done on the standard linux `ubuntu-latest` image.
 
 The main steps that occur are:
-- The timezone is changed to NZST, since that is the time zone we are using, and what the tests are generated in
-- It then setups the java 17 jdk, using the `temurin` distribution
-- All the maven depdencies that are able to be cached are. This can save time in repeated triggers of the workflow
+- The timezone is changed to NZST, since that is the time zone we are using, and what the devices we use to test will have the time as,
+- It then setups the java 17 jdk, using the `temurin` distribution,
+- All the maven depdencies that are able to be cached are. This can save time in repeated triggers of the workflow,
 - Finally the maven package is built. This also runs through all the tests that are included in the project, and if any test fails or step in the build/compilation this step will fail and the check will not pass
 
 
