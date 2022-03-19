@@ -1,5 +1,3 @@
-# Socket io
-
 ## Events
 
 | Event Name | Description                                                  |
