@@ -1,7 +1,7 @@
 **General Information**
 
 * [Home](https://github.com/SE701-T1/frontend/wiki)
-* [Contributing-Guidelines](https://github.com/SE701-T1/frontend/wiki/Contributing-Guidelines)
+* [Contributing Guidelines](https://github.com/SE701-T1/frontend/wiki/Contributing-Guidelines)
 * [Code of Conduct](https://github.com/SE701-T1/frontend/wiki/Code-of-Conduct)
 * [License](https://github.com/SE701-T1/frontend/wiki/License)
 
