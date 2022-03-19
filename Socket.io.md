@@ -66,3 +66,5 @@ This class contains the following relevant methods:
 ## Further information and examples
 
 For more documentation about socket.io please refer to the official [socket.io](https://socket.io/docs/v4/) documentation.
+
+For specific Socket.IO server implementation used refer to the [netty socket.io](https://github.com/mrniko/netty-socketio) implementation on github.
