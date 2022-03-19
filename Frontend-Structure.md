@@ -15,7 +15,7 @@ Our assets file is designated for assets we had designed for our usage. This is 
 ### Components
 Components are contained within the component subfolder. These components are then contained in their own folders, allowing for CSS files for stylings and folders for unit testing. Unit tests themselves are contained as a subfolder in order to allow for them to be close to the file being tested while not being in the exact same directory. Furthermore, the component subfolders allow for easy reuse of these components by allowing them and their logic to be self-contained. 
 
-**Subfolders: **
+**Subfolders:**
 * Carousel
 * ChatBuddyDetail
 * Chatheader
