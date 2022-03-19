@@ -94,6 +94,8 @@
     * Messaging team
     * Users team
 
+
+
 # 🗓️ 11th March (Backend Team)
 
 **Time:** 12:00pm - 01:00pm
@@ -165,6 +167,37 @@
 * Think about the type of pairing we are doing
 * How do these map to endpoints
 * Flynn to start setting backend structure
+
+
+
+# 🗓️ 8th March (Full Team)
+
+**Time:** 05:00pm - 06:00pm
+
+**Lead:** Flynn Fromont
+
+**📃 Agenda**
+
+* Talk about previous tasks
+
+**🖋️ Notes**
+
+* Shreya and Arathi went through the Contribution and Code of Conduct markdown files they worked on, so the group members are aligned on what guidelines have been put in place.
+  * We made subtle changes to these files from some group suggestions.
+* Went through the issue labels which have been made to see if anyone has any new suggestions.
+  * Blocked status needs to include a reference to the issue that it blocks so we have a reference and nothing is left to interpretation.
+* We went through the shortlisted projects so that we can decide on the final idea.
+  * Class Buddy Match was selected using a Discord poll.
+  * Discussed whether we want to create an Android application using Java, or a progressive web application.
+
+
+**💻 Action Points**
+
+* Create poll strong preference/idc for backend/frontend
+* Create a poll for team preferences/idc
+* Create a poll if you are willing to be team lead
+* Any document work that needs changes to be done
+* Shrey clarify if we are allowed 2 repositories
 
 
 
