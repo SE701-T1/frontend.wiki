@@ -1,10 +1,102 @@
+# 🗓️ 15th March (Full Team)
+
+**Time:** 05:00pm - 06:00pm
+
+**📃 Agenda**
+
+* Team updates:
+  * Timetable
+    * Decided calendar style layout is out of scope
+    * Decided to just display courses on timetable page (more appropriate to call it courses page)
+    * Decided to include withdraw button with courses, and buddys that a user has been paired with
+    * Investigated .ics file and how to upload and process this
+    * Scaffolded Upload Page
+    * Implemented timetable endpoint
+    * Can retrieve courses from .ics file
+    * Working on allowing upload of a .ics file
+    * Working on populating each user with their courses
+    * Working on populating courses and students within the courses
+  * Communication
+    * Met with someone from Messaging team
+    * Decided on Socket I/O library
+    * Decided on endpoints and events needed
+    * Decided on data models needed
+    * Implemented Socket I/O library
+    * Implementing data models and API specification
+    * Implementing core events to handle sending and receiving messages
+  * Pairing
+    * Met with messaging team and defined the main endpoints required
+    * 2 of the 3 blank endpoints setup, 1 is a bit more dependent on course entity being setup
+    * Course-Students schema is being setup at the moment, with integration test for testing database
+    * After this pr we will implement the logic for the actual endpoints
+  * Messaging
+    * Met with pairing & comms team 
+    * Addition of the Figma designs (and moving towards creating these components, please use references hahaha) 
+    * Routes have been added (and can be tested)
+    * Addition of navigation bar within the front end 
+    * Building components - profile pictures, loading components etc., - can likely be used across the board
+    * Working on pairing UI
+  * Users
+    * Frontend: 
+      * WD: The carousel and login UI button component have been implemented, so the next task is to merge these into a new page component called Login- (+ make it responsive)
+      * TBD: Planning the preferences screen to toggle pairing mode
+    * Backend:
+      * WD: Users entity is created which has a unique ID + personal information and its related to an entity called Buddies.
+      * WD: /pairingEnabled endpoint has been implemented to configure that flag
+      * Give a brief overview of how the authentication will work across the app
+      * D: Axios interceptors for creating requests that need auth?
+      * TBD: BE middleware has to be implemented (Issue 57)
+* Discussion of issues requiring multiple teams or full-team
+* Label for the team responsible? Looking through all issues is a bit overwhelming
+* Reminder to write issues, review issues, review pr’s (these are how we are all individually assessed)
+* Also to assign yourself and update labels on issues that you are working on
+* Proposal to do the majority of the documentation/wiki work over the weekend?
+* Other documentation we need to work on:
+  * Short README file for both the repositories briefly explaining the project.
+  * Formally document the “Approval Process” in the wiki
+  * Reminder: When issues are closed, we have to manually change the “Status: In Progress” flag to “Status: Completed”
+  * Should we update the Contributors list on README to reflect the team structure?
+  * Document the usage of custom issue labels on the wiki
+
+**🖋️ Notes**
+
+* Timetables
+  * Working through gotten a basic endpoint up and running
+  * Parsing of ics file done
+  * Front end upload of ics also being worked on
+* Communication
+  * Started socket.io, implemented it, currently working on the models 
+  * Setting up events for sending and receiving of messages
+* Messaging:
+  * New figma designed and implemented into the project
+  * New routes setup and able to be tested
+  * Starting building components
+  * Built a loading component that can be used for wip endpoints
+  * MIA member, James was to get in contact with them
+* Users:
+  * FE worked on the relevant components
+  * Goal to make it responsive
+  * preferences/settings
+    * If anything needs to be added get in touch ASAP
+    * BE working on the user entity
+    * Pairing enabled endpoint is able to be contacted by frontend and toggle the flag
+* Discussion of User authentications
+  * For anything requiring authentication will need to use a routing component
+  * Backend looking at including middleware for intercepting requests and checking jwt tokens, 
+  * After login endpoint is setup for google auth, a token is returned to FE 
+* Front end
+  * Use axios instead of fetch, includes authorization header automatically, compared to using fetch which would require manual addition of the header
+* Label for teams who assigned
+  * Team agreement for creation of new issues to reflect the team it is for
+    * Timetable team
+    * Communication Team
+    * Pairing team
+    * Messaging team
+    * Users team
+
 # 🗓️ 11th March (Backend Team)
 
 **Time:** 12:00pm - 01:00pm
-
-**Lead:** -
-
-**Absent:** -
 
 **📃 Agenda**
 
@@ -39,20 +131,17 @@
   * Documentation would be needed to clarify this process if we have specific teams and if it is not clear which team the certain subdirectory belongs to
 * Going ahead with option 2 (specific subdirectories with owner files related to teams) + a bit of option 3 for shared directories 
 
-
 **💻 Action Points**
 
 * Test repo/server works
 * Have team meetings decide issues
 * Issues assigned to go off and be done 
 
+
+
 # 🗓️ 10th March (Pairing Team)
 
 **Time:** 10:30am - 11:30am
-
-**Lead:** -
-
-**Absent:** -
 
 **📃 Agenda**
 
@@ -77,13 +166,13 @@
 * How do these map to endpoints
 * Flynn to start setting backend structure
 
+
+
 # 🗓️ 3rd March (Everyone)
 
 **Time:** 10:00am - 11:00am
 
 **Lead:** Flynn Fromont
-
-**Absent:** -
 
 **📃 Agenda**
 
