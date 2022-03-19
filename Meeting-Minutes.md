@@ -50,6 +50,52 @@
 
 
 
+# 🗓️ 17th March (Users Team)
+
+**Time:** 12:00pm - 01:00pm
+
+**📃 Agenda**
+
+* Frontend
+  * Are changes from the Login page merged in? If so, we should create a ticket for embedding the authentication logic into that page.
+    * Discuss the changes of endpoints for the login page and dashboard
+  * Requirement of a log out button on the Nav component
+  * Discuss the creation of the settings page, which may consist of just one button
+* Backend
+  * Really good work on the /login endpoint, is that issue completed or any small tasks are remaining?
+    * Aside: If CSRF protection has been enabled again after pushing the changes, how will the FE be able to communicate with the BE?
+    * Is there a way to disable auth for some endpoints?
+  * Discuss the progress for the /validate endpoint
+    * No issue currently for this task
+  * Discuss the progress for the middleware
+    * Issue already exists
+* What documentation should we write for our team’s work?
+  * All our issues / PRs are detailed, great to see :)
+  * A good description of the full auth process in the wiki
+* Reminder to label all our issues with “Team: Users”
+
+**🖋️ Notes**
+
+* Wrote the issue together for the /validate endpoint to verify the JWT tokens on the FE.
+  * Discussed why this endpoint was required in the first place. Becausue some of the auth pages might not make BE requests, hence we need a quick way to find out whether the JWT is valid.
+* Went through the issues created between this meeting and previous, and LGTMed everything and made changes if required.
+* Implementation details about how the toggling button would work
+* Discussing whether endpoints can be ignored in the Auth middleware
+
+**💻 Action Points**
+
+* Check if the button is working properly. If not, create an issue for adding an arrow function into the onSuccess handler (Dhvani)
+* Check whether the login page works on the /login endpoint with the current Google console configuration (Dhvani)
+* Ticket: Create the log out button in the Nav component (Dhvani)
+* Ticket: Work on the UI of the setting page which will consist of a single toggle button for user pairing enabled. (Dhvani)
+* Ticket: Add the authorization logic into the Login component and change the routes structure (Shrey)
+* Work on the implement validate endpoint issue (Yulia)
+* Ticket: Fixing the schema of user-buddies pairing (CZ)
+* The middleware and /authorize needs to be worked on
+* Tentative due date for 18th March
+
+
+
 # 🗓️ 16th March (Messaging Team)
 
 **Lead:** CZ
