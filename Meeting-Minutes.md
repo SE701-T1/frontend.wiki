@@ -156,6 +156,49 @@
 
 
 
+# 🗓️ 12th March (Messaging Team)
+
+**Time:** 04:00pm - 05:00pm
+
+**Lead:** Lilly
+
+**Time:** Ibrahim
+
+**📃 Agenda**
+
+* Go through last meeting action points
+* Review new figma design
+* Review issues
+* Setup for meeting w/ Pairing team
+* Sprints
+
+**🖋️ Notes**
+
+* Action Points from last meeting
+* Have we managed to get in contact with Ibrahim
+* Done issues
+* Review new Figma design
+* Sprint length - 3 days
+
+**💻 Action Points**
+
+* Discussions with Pairing team: 
+  * Finding a buddy for papers: how will API look? 
+    * Based on courses you have, one buddy at a single point in time
+    * One buddy you make at the time from the course selection
+    * Discussion about field for if people are open for matching 
+  * Is there a way for future expansion to having buddy groups 
+  * API we require
+    * Get pair
+  * What is their distinction to communication team? I.e. what do they handle beyond the obvious? 
+  * Push up swagger priority
+  * Create future issue for buddy groups
+* Discussions with communication team:
+  * Group chat threads (people enrolled in the same paper)?
+* Active now info - ask which team
+
+
+
 # 🗓️ 11th March (Backend Team)
 
 **Time:** 12:00pm - 01:00pm
