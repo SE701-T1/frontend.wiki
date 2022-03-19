@@ -205,7 +205,7 @@
 
 **Time:** 10:00am - 11:00am
 
-**📃 Agenda**
+**🖋️ Notes**
 
 * Team went through the Login prototype to get suggestions to improve the layout, and just see what other people think about it.
   * Discussion between light vs. dark variants and what we want.
@@ -226,6 +226,74 @@
 * Split into nice to have / required list - Subteams
 * Suggest colours on the Figma file by tonight 5pm
 * Poll to decide colours by midnight - Jess
+
+
+
+# 🗓️ 10th March (Messaging Team)
+
+**Lead:** Lilly
+
+**Absent:** Ibrahim
+
+**📃 Agenda**
+
+* Wants & Needs/Nice to Haves
+* Features & UI
+* Addition of Issues
+
+**🖋️ Notes**
+
+* Immediate Needs: 
+  * Page/screen for messaging 
+  * URL/address: ../message/id/
+  * Person search
+  * Pairing screen
+  * Messaging functionality itself 
+  * Navigation bar
+* Wants/Nice To Have:
+  * Same course thread
+  * Message search
+  * Delete conversation 
+  * Unmatch conversation (it’s like Tinder)
+  * Sending media (images, video, gifs etc.)
+  * Hide sidebar 
+  * Sent and read symbol for message
+  * Filter by course
+* Do we want to be able to find multiple buddies at one?
+* Issues Setup Library:
+  * Material UI
+  * React Router
+* Issues Component:
+  * Course card component 
+  * Chat bubble component
+  * Chat list component
+  * Chat input component
+  * Navigation bar component 
+  * Search bar component
+  * Loading component 
+
+**💻 Action Points**
+
+* Inform the pairing team that the user should be able to pair up with a certain paper
+* Can they find a buddy for multiple papers
+* Talk to user team about gender
+* Set up meeting w BE team around API/functionality of features
+* Creating issues 
+* Issues Setup Library: (Done this by Friday)
+  * Material UI - Setup Material UI - Danil
+  * React Router - CZ
+* Issues Component: (Write issues)
+  * Course card component - Steph
+  * Message bubble component -Steph
+  * Chat list component - Danil
+  * Chat input component - SV
+  * Navigation bar component - SV
+  * Search bar component - Lilly
+  * Loading component - Lilly
+  * Popup component -Kirsty
+  * Pairing Screen -Kirsty
+  * Chat page - Kirsty
+  * Next meeting Saturday 4 PM
 
 
 
