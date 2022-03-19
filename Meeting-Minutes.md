@@ -4,7 +4,6 @@
 
 **📃 Agenda**
 
-* Overview
 * Issues 
 * Wiki
 
@@ -175,6 +174,7 @@
     * Users team
 
 
+
 # 🗓️ 14th March (Communications Team)
 
 **Time:** 12:00pm - 01:00pm
@@ -257,6 +257,64 @@
 * Discussions with communication team:
   * Group chat threads (people enrolled in the same paper)?
 * Active now info - ask which team
+
+
+
+# 🗓️ 11th March (Timetable Team)
+
+**Time:** 05:00pm - 06:00pm
+
+**📃 Agenda**
+
+* Frontend meeting recap
+* Backend meeting recap
+* Screens
+* Input method/s for Timetable
+* Create Issues
+
+**🖋️ Notes**
+
+* Front end
+  * How to upload files or the calendar
+  * The homepage is increasing our scope too much?
+    * Just lay it out columns of your class
+    * Not a calendar??
+    * Yes out of scope - maybe nice to have
+* Backend
+  * Store the files?
+    * Might need to store it temporarily?
+    * Store it in a random folder :>
+    * Some kind of file upload thing 
+  * Or we need post a ics download link
+    * and download in backend
+* Recap of technologies in backend meeting
+* How to represent timetable?
+  * 7 day week?
+  * Just having an upload method with calendar file (or link ics)
+  * Look into how ics represents timetable
+  * Look into Java? or Node? module to process ics files
+* Have a list of courses 
+  * Might need to auto generated courses by timetable
+  * We don’t need to know the time of their courses 
+* Looking into ICS files
+  * Timezone information, there each events in the ics file
+  * We probably don’t care about splitting people by streams (just need course name)
+  * Might need to detect which semester this is?
+* Display timetable?
+  * Change name to courses, calendar out of scope
+* Upload Timetable
+  * Instructions on how to get file
+  * Upload file button?
+  * URL option
+
+**💻 Action Points**
+
+* Need to talk to other teams e.g pairing team how stuff work
+  * Scheme etc
+* Decide how to take in the timetable file and process it to extract information
+* Communicate between user and timetable teams to decide how to store user data, including courses they take
+* Investigate how to upload .ics file on the frontend
+* Create a basic page for uploading timetable
 
 
 
