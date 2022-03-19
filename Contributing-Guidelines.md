@@ -33,7 +33,7 @@ All hard-to-understand areas code area must be commented.
 Pull requests should be created to merge all changes. The pull request form should auto fill with the template PR file. Other team members will review the proposed code and suggest changes as required. Discussions about the code should be kept to the relevant issue/PR so that all team members can see and benefit from it.
 
 ## Code review process
-Team members in the relevant sub-team will review the code submitted for PR. Team members will review code for readability, style, bugs, test coverage and completion of acceptance criteria. The reviewers should also make ensure that the application works as expected, all previous tests pass, and new features have associated unit tests.
+Team members in the relevant sub-team will review the code submitted for PR. Team members will review code for readability, style, bugs, test coverage and completion of acceptance criteria. The reviewers should also ensure that the application works as expected, all previous tests pass, and new features have associated unit tests.
 
 ## Owners
 The different parts of the project are owned by different contributors. The owners of each sub-team should review PR's related to their area of the project. [insert links to owners files] 
