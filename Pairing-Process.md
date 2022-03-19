@@ -10,7 +10,7 @@ The pairing process is mainly divided into 3 phases:
 ### Assumption(s):
 * Buddies can only be added through pairing process, not by searching a specific name in a course.
 ### Path for users to actively find a buddy:
-1. Users can tick **at least one paper** they take and match a buddy that takes the same course, the system will try to **find a result that fulfills as many of the selected courses as possbile**. (This would be mentioned to the users)
+1. Users can tick **at least one paper** they take and match a buddy from one of the selected courses.
 ### Path for users to enable to be paired
 1. A **global setting flag** in account setting page for users to eanble being paired with any courses they take.
 
