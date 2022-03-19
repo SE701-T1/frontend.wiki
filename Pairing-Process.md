@@ -2,7 +2,7 @@ This page contains information and planning about the entire pairing process of 
 
 The pairing process is mainly divided into 3 phases:1. Before pairing 2. Design of pairing algorithm 3. After pairing.
 # Before pairing
-### Assumpation(s):
+### Assumption(s):
 * Buddies can only be added through pairing process, not by searching a specific name in a course.
 ### Path for users to actively find a buddy:
 1. Users can tick **at least one paper** they take and match a buddy that takes the same course, the system will try to **find a result that fulfills as many of the selected courses as possbile**. (This would be mentioned to the users)
