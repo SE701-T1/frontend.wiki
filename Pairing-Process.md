@@ -14,9 +14,9 @@ The pairing process is mainly divided into 3 phases:
 ### Path for users to enable to be paired
 1. A **global setting flag** in account setting page for users to eanble being paired with any courses they take.
 
-# Desin of pairing algorithm
+# Design of pairing algorithm
 ### Path of pairing
-1. The pairing system will look at the selected courses and return **a list of students** that also takes those courses and enable option of being paired. The more similar their timetables of selected papers are, the student will **have higher possibility** of being put in the list.
+1. The pairing system will look at the selected courses and return **a list of students** that also takes those courses (as long as the students have enabled the option to allow for pairing).
 
 * If the system sucessfully find matched buddy list
 
