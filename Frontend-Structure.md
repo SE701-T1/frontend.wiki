@@ -15,11 +15,36 @@ Our assets file is designated for assets we had designed for our usage. This is 
 ### Components
 Components are contained within the component subfolder. These components are then contained in their own folders, allowing for CSS files for stylings and folders for unit testing. Unit tests themselves are contained as a subfolder in order to allow for them to be close to the file being tested while not being in the exact same directory. Furthermore, the component subfolders allow for easy reuse of these components by allowing them and their logic to be self-contained. 
 
+**Subfolders: **
+* Carousel
+* ChatBuddyDetail
+* Chatheader
+* Chatinput
+* Chatlist
+* CourseCard
+* DialoguesList
+* Example
+* Loading
+* MessageBubble
+* NavBar
+* PopUp
+* ProfileBadge
+* Theme
+* Timetable
+* UserSearch
+
 ### Context
 The context subfolder is utilised for context-related files. This includes token validation and effects related to it.
 
 ### Pages
-Our pages are contained within a folder containing subfolders. This helps to bring forward the containment and stylings related to each page, as well as the necessary and related components that won't be reusable. 
+Our pages are contained within a folder containing subfolders. This helps to bring forward the containment and stylings related to each page, as well as the necessary and related components that won't be reusable. Our routing for the pages is also contained within the pages, as this ultimately defines a lot of the movement within the different pages. 
+
+**Subfolders**
+* Chat
+* Dashboard
+* Login
+* Pairing
+* Routes
 
 ### Utils
 We have file for common/shared utils. Currently this is utilised by the util file for the time formatter, but in future cases, we might see other utils that require sharing across the project, such as 
