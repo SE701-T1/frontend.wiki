@@ -175,6 +175,31 @@
 
 
 
+# 🗓️ 14th March (Timetable Team)
+
+**Time:** 05:00pm - 06:00pm
+
+**🖋️ Notes**
+
+* Figure out how to parse the ics file. If we get the string that comes after the summary field we can filter out duplicates.
+* Created basic endpoints for courses.
+* Figure out how to process the ical file. No restrictions for now so we can store how we like. We decided to leave the data as a list of strings? Once we have a demo then we can add more data.
+* Potentially add tag for teams in issues
+* Upload file implementation :
+  * Frontend team supplies the url and the backend team can query it to retrieve the file.
+* Issues Frontend
+  * Style Courses Page #21
+  * Style Timetable Upload Page #20
+  * Scaffold Courses Page #19
+  * Implement frontend of file upload #18
+  * Scaffold Upload Page #17
+  * Link URL input on upload page #47
+* Issues Backend
+  * Endpoint to take in Timetable file #51
+  * Endpoint for Timetable file upload #52
+
+
+
 # 🗓️ 14th March (Communications Team)
 
 **Time:** 12:00pm - 01:00pm
