@@ -4,3 +4,8 @@
 3. Allow users to remove conversations.
 
 # Possible Backend Additions:
+
+1. Endpoint implementation for search function in chat page.
+2. Endpoint implementation for users to unmatch, block or report buddies.
+3. Endpoint implementation to remove conversations.
+4. Add group chat options (would likely require the editing of some data models).
