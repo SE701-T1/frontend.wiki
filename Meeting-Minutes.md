@@ -1,3 +1,28 @@
+# 🗓️ 16th March (Messaging Team)
+
+**Lead:** CZ
+**Absend:** Ibrahim
+
+**📃 Agenda**
+
+* Sprint Retrospective
+* Sprint update
+
+**🖋️ Notes**
+
+* Pairing result pop up component #12  Not done
+* Chat Top bar #NA 1 Need to make a PR
+* Pages 
+  * Pairing courses page
+  * Chat page
+  * Popup component logic
+* People who finish should work on documentation
+
+<img width="785" alt="image" src="https://user-images.githubusercontent.com/39754888/159107083-9590635d-d06f-4d94-9609-7bbe91fefb87.png">
+<img width="785" alt="image" src="https://user-images.githubusercontent.com/39754888/159107091-a5c41984-761a-4c45-9c0a-bc830ee6ab83.png">
+
+
+
 # 🗓️ 16th March (Communications Team)
 
 **Time:** 06:00pm - 07:00pm
