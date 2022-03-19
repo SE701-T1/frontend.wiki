@@ -6,11 +6,11 @@
 
 **Absent:** -
 
-## 📃 Agenda
+**📃 Agenda**
 
 * Go over plan for pairing team over the next few days
 
-## 🖋️ Notes
+**🖋️ Notes**
 
 * All at a similar level for backend 
 * Tech to look into, Spring, Maven, Junit, 
@@ -21,7 +21,7 @@
 * Look into Spring project
 * Create a backend template
 
-## 💻 Action Points
+**💻 Action Points**
 
 * Look into backend concepts
 * Think about what sort of data we may want for pairing
@@ -37,7 +37,7 @@
 
 **Absent:** -
 
-## 📃 Agenda
+**📃 Agenda**
 
 * Introductions (Name/Degree, no pressure for fun facts)
 * Set weekly team meeting/update time
@@ -56,7 +56,7 @@
   * Conventions for branch and PR naming
   * Configuration for tools like ESLint, Prettier etc., if we are working with JS/TS
 
-## 🖋️ Notes
+**🖋️ Notes**
 
 Example of a possible leadership structure. It could potentially be tweaked to have five teams of four people each.
 
@@ -72,7 +72,7 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 * Discussion about some important tasks like creating issue labels (Sane GitHub Labels | by Dave Lunny | Medium), and writing documentation in the GitHub repo such as the OWNERS file, code of conduct etc.
 * Finally, decide on the action points (what needs to be done until the next meeting), and assign them to people.
 
-## 💻 Action Points
+**💻 Action Points**
 
 - Poll to decide project ideas for team (Deadline Saturday) (Flynn)
 - Announcement of deadlines (Flynn) 
