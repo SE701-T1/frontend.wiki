@@ -1,4 +1,35 @@
-# 🗓️ Thursday 3rd March
+# 🗓️ Thursday 10th March (Pairing Team)
+
+**Time:** 10:30am - 11:30am
+
+**Lead:** -
+
+**Absent:** -
+
+## 📃 Agenda
+
+* Go over plan for pairing team over the next few days
+
+## 🖋️ Notes
+
+* All at a similar level for backend 
+* Tech to look into, Spring, Maven, Junit, 
+* Databases:
+  * MySQL
+  * PostgreSQL
+  * MongoDB
+* Look into Spring project
+* Create a backend template
+
+## 💻 Action Points
+
+* Look into backend concepts
+* Think about what sort of data we may want for pairing
+* Think about the type of pairing we are doing
+* How do these map to endpoints
+* Flynn to start setting backend structure
+
+# 🗓️ Thursday 3rd March (Everyone)
 
 **Time:** 10:00am - 11:00am
 
@@ -43,17 +74,17 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 
 ## 💻 Action Points
 
-- [ ] Poll to decide project ideas for team (Deadline Saturday) (Flynn)
-- [ ] Announcement of deadlines (Flynn) 
-- [ ] Poll of comfortable technologies (Deadline Saturday) (Flynn)
-- [ ] Scheduled message for daily updates (Lilly)
-- [ ] Add detail to the final ideas + mention how it will be split between 20 people (Kirsty)
-- [ ] Poll of who is taking 750 (MERN Stack) (Flynn)
-- [ ] Contact the last two team members (Jess)
-- [ ] Start Creating the code of conduct (Shreya)
-- [ ] Start Creating the contributing guide (Arathi)
-- [ ] Creating the owners file (Yulia)
-- [ ] About code owners - GitHub Docs
-- [ ] Create the issue labels (Shrey)
-- [ ] Exporting meeting minutes into wiki (Shrey)
-- [ ] Issue template + PR template (Shrey)
+- Poll to decide project ideas for team (Deadline Saturday) (Flynn)
+- Announcement of deadlines (Flynn) 
+- Poll of comfortable technologies (Deadline Saturday) (Flynn)
+- Scheduled message for daily updates (Lilly)
+- Add detail to the final ideas + mention how it will be split between 20 people (Kirsty)
+- Poll of who is taking 750 (MERN Stack) (Flynn)
+- Contact the last two team members (Jess)
+- Start Creating the code of conduct (Shreya)
+- Start Creating the contributing guide (Arathi)
+- Creating the owners file (Yulia)
+- About code owners - GitHub Docs
+- Create the issue labels (Shrey)
+- Exporting meeting minutes into wiki (Shrey)
+- Issue template + PR template (Shrey)
