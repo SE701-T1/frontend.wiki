@@ -1,3 +1,21 @@
+# 🗓️ 18th March (Timetable Team)
+
+**Time:** 10:00am - 11:00am
+
+**🖋️ Notes**
+
+* To do important before demo and project hand over :
+  * URL endpoint. 
+  * Course Page Scaffold
+  * Routing on front end - taken to timetable upload page when click upload button
+* Documentation needs:
+  * Designs - link to figma
+  * Page in wiki 
+  * Possible expansion of features - include more detail about courses etc
+  * Link to buddies that a user has - backend endpoint - Daniel to do
+  * Team Structure/Management
+  * Jess to confirm documentation tasks needed and then we can allocate
+
 # 🗓️ 18th March (Messaging Team)
 
 **Time:** 09:00pm - 10:00pm
