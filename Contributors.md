@@ -36,6 +36,8 @@ This page contains information about all contributors of this project.
 | SV Singh | [sv-singh](https://github.com/sv-singh/) | ssin610| Frontend |
 | Stephy Yu | [colaMeowSY](https://github.com/colaMeowSY) | yyu246 | Frontend |
 | Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720| Frontend |
+| Cheng-Zhen Yang | [scorpionknifes](https://github.com/scorpionknifes) | cyan562| Frontend |
+
 
 
 **User**
