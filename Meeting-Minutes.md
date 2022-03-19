@@ -193,6 +193,42 @@
 
 
 
+# 🗓️ 14th March (Users Team)
+
+**Time:** 08:30pm - 09:00pm
+
+**🖋️ Notes**
+
+* Going through the draw.io diagram to just see how the authentication flow would work.
+* Decided that the Google JWT is only used during the login stage, but then after that we will generate our own JWT
+  * This avoids the problem of expiring Google JWT
+  * We also don’t need to check against google servers each time the user sends a request to the backend.
+
+**💻 Action Points**
+
+* Issue BE: Getting the JWT from Google, and generating our own JWT (persisting that)
+* Issue FE: Putting together a Login page component that includes the button and the carousel component created earlier.
+  * This would also include a call to the backend to transfer Google JWT to the backend.
+  * Making it responsive (media queries)
+* Another action point for the frontend team is to work on creating the global store.
+* Issue BE: Adding auth method to UserService which can be called by all other endpoints
+  * This checks that the given JWT exists in the user table
+  * Return id from JWT if possible so other endpoints can use the id
+  * Remove id from UserDTO
+* Due on Wednesday night
+
+**Post-Meeting Discussion**
+
+* Creating an issue for implementing an endpoint which verifies our custom JWT.
+  * It would return 2xx for success, and 4xx for failure.
+
+**Useful Links**
+
+* https://www.baeldung.com/spring-mvc-handlerinterceptor 
+* https://github.com/eugenp/tutorials/blob/master/spring-security-modules/spring-security-web-mvc-custom/src/main/java/com/baeldung/web/interceptor/UserInterceptor.java
+
+
+
 # 🗓️ 14th March (Timetable Team)
 
 **Time:** 05:00pm - 06:00pm
