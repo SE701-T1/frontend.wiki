@@ -12,7 +12,8 @@ This process is not perfect as if there is a runtime issue that is not picked up
 This is the current `maven.yml` workflow that is used on `SE701-T1/backend`.
 
 The workflow is triggered on `pull_request` for the `main` branch only.
-The build gets done on the standard linux `ubuntu-latest` image
+The build gets done on the standard linux `ubuntu-latest` image.
+
 The main steps that occur are:
 - The timezone is changed to NZST, since that is the time zone we are using, and what the tests are generated in
 - It then setups the java 17 jdk, using the `temurin` distribution
