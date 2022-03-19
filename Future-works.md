@@ -2,6 +2,7 @@
 1. Add a search function in the chat page to allow users to search their historical messages. 
 2. Allow users to unmatched, blocks or report their buddies.
 3. Allow users to remove conversations.
+4. Create group chat for all users that takes the same paper. 
 
 # Possible Backend Additions:
 
