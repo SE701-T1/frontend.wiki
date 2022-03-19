@@ -1,3 +1,38 @@
+# 🗓️ 18th March (Messaging Team)
+
+**Time:** 09:00pm - 10:00pm
+
+**📃 Agenda**
+
+* Overview
+* Issues 
+* Wiki
+
+**🖋️ Notes**
+
+* Overview
+  * Socket.io - Making PR, gave up testing - tonight (Danil)
+  * Pairing Page - DONE (Kirsty)
+  * Popup - Reformatting -ETA tmw morning done by 12 pm (Lilly)
+  * Chat listing (Stephy)
+  * Mobile version
+  * Still need to connect stuff 
+  * API endpoint - good draft PR (SV)
+  * Unit tests
+  * Blocker - endpoint not implemented
+* Issues
+  * Chat time like messenger
+
+<img width="790" alt="image" src="https://user-images.githubusercontent.com/39754888/159107269-0faa2c0c-9e29-407d-923e-f3b6f387d2d3.png">
+
+**💻 Action Points**
+
+* Issues to setup
+  * Need to setup connection between Pairing and Popup Issues - Kirsty
+* SV - setup github workflows
+
+
+
 # 🗓️ 16th March (Messaging Team)
 
 **Lead:** CZ
