@@ -19,4 +19,4 @@
 * [Authentication Flow](https://github.com/SE701-T1/frontend/wiki/Authentication-Flow)
 * [Pairing Process](https://github.com/SE701-T1/frontend/wiki/Pairing-Process)
 * [Socket.io](https://github.com/SE701-T1/frontend/wiki/Socket.io)
-* [Testing](https://github.com/SE701-T1/frontend/wiki/Testing)
+* [Frontend Testing](https://github.com/SE701-T1/frontend/wiki/Frontend-Testing)
