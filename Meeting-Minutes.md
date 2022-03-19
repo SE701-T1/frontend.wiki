@@ -303,6 +303,54 @@
 
 
 
+# 🗓️ 12th March (Users Team)
+
+**Time:** 12:30pm - 01:30pm
+
+**📃 Agenda**
+
+Potential OAuth Workflow
+
+<img width="635" alt="image" src="https://user-images.githubusercontent.com/39754888/159107968-f976c334-d036-4671-a17c-04515b75672d.png">
+
+* Frontend
+  * Discuss alternatives for creating the authentication middleware, based on what the backend team has decided on what to use (e.g. Google, or Email/Password)
+  * Final UI will also depend on what authentication methods we are using.
+  * Create issues and assign them.
+  * Get the basic sense of how we would be coding for example components, to maintain the integrity of code. 
+  * Is the UI for importing an initial timetable part of the User registration flow? - need to confirm with another team
+    * Probably the timetable team
+* Backend
+  * How to store timetable information for users?
+  * Create issue for adding user functionality: UserController, UserService, UserRepository, User Entity, UserDTO
+  * Create issue for backend login/authentication functionality
+
+**🖋️ Notes**
+
+* Discussed the general flow of what the Authentication process may look like.
+  * Everyone was happy with the general flow but we may tweak the process at later stages.
+  * Summary of the process: 
+    * Oauth (No email password)
+    * Backend
+      * https://www.callicoder.com/spring-boot-security-oauth2-social-login-part-1/ 
+      * Use JWT instead of storing a cookie inside database
+    * Frontend
+      * https://dev.to/sivaneshs/add-google-login-to-your-react-apps-in-10-mins-4del 
+    * Profile images
+      * Auto setup a random image
+      * Upload image is a nice to have
+    * Add introduction page
+* Auth in frontend
+  * Context or Hooks (Auth Middleware)
+
+**💻 Action Points**
+
+* Talk with the Timetable team regarding the flow of the timetable upload, and whether that's part of the Login stage.
+* Brush up the UI so that we remove all username/password fields.
+  * Implement the UI on the weekend after creating the issues.
+
+
+
 # 🗓️ 11th March (Timetable Team)
 
 **Time:** 05:00pm - 06:00pm
