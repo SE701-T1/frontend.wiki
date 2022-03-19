@@ -201,7 +201,7 @@
 
 
 
-# 🗓️ 10th March (Communications Team)
+# 🗓️ 10th March (Frontend Team)
 
 **Time:** 10:00am - 11:00am
 
