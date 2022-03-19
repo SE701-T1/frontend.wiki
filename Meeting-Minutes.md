@@ -1,3 +1,22 @@
+# 🗓️ 16th March (Communications Team)
+
+**Time:** 06:00pm - 07:00pm
+
+**📃 Agenda**
+
+* Assign tasks further
+* Discuss issues needed to be doe
+* Bring up any problems
+
+**🖋️ Notes**
+
+* Most people are on track to completing their issues
+* Some issues were blocked so people couldn’t complete them
+* More issues will need to be further assigned but that can’t happen till existing and allocated issues are resolved
+* Sprint till Friday.
+
+
+
 # 🗓️ 15th March (Full Team)
 
 **Time:** 05:00pm - 06:00pm
