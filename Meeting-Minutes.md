@@ -201,6 +201,34 @@
 
 
 
+# 🗓️ 10th March (Communications Team)
+
+**Time:** 10:00am - 11:00am
+
+**📃 Agenda**
+
+* Team went through the Login prototype to get suggestions to improve the layout, and just see what other people think about it.
+  * Discussion between light vs. dark variants and what we want.
+* Discussing the flow of the application (how the end-user will move from the login/register phase to the actual application), how to input the timetable.
+  * (calendar vs. manual input)
+* We should collaborate to make sure the colours are coherent with each other
+* The five screens we are going to have are Timetable,Match DMs, Threads, Profile.
+* Decide on how the users will be able to re-import their classes once their account has been created.
+
+**🖋️ Notes**
+
+* Prototype out the other pages like calendar, settings - Subteams
+  * Other pages already look pretty nice like the chats page.
+* Setup the react application along with ESLint, testing setup - Shrey
+* Upload the react tutorials with the group - Jess
+* Work out the users team: global state - Users team
+* Testing documentation upload - Shrey
+* Split into nice to have / required list - Subteams
+* Suggest colours on the Figma file by tonight 5pm
+* Poll to decide colours by midnight - Jess
+
+
+
 # 🗓️ 10th March (Pairing Team)
 
 **Time:** 10:30am - 11:30am
