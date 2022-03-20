@@ -20,6 +20,7 @@
 * [DevOps](https://github.com/SE701-T1/frontend/wiki/DevOps)
 * [Frontend Structure](https://github.com/SE701-T1/frontend/wiki/Frontend-Structure)
 * [Backend APIs Endpoints](https://github.com/SE701-T1/frontend/wiki/Backend-Endpoints)
+* [Architecture Diagram](https://github.com/SE701-T1/frontend/wiki/Architecture-Diagram)
 * [Backend Entity Design](https://github.com/SE701-T1/frontend/wiki/Backend-Entity-Design)
 * [Authentication Flow](https://github.com/SE701-T1/frontend/wiki/Authentication-Flow)
 * [Pairing Process](https://github.com/SE701-T1/frontend/wiki/Pairing-Process)
