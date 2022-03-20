@@ -32,7 +32,7 @@ This page contains the information of each contributor contributions to this pro
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Lilly Zhang (lead) | <li>Created loading component for the front end</li><li>Created pairing popup component for front end</li><li>Connected loading and pairing component together for full popup component</li><li>Connection of popup with the pairing page</li><li>Unit testing for loading and popup screen</li><li>Setup for common shared courses</li><li>Frontend Structure wiki page</li><li>Leading meetings</li> |
-|Kirsty Gong| |
+|Kirsty Gong| <li>Created the profile badge for frontend</li><li>Created course card component for the pairing page </li><li>Created the pairing page and implemented the course selection function for pairing</li><li>Unit testing for frontend components</li><li>Connect pairing page to its require API</li><li>Contributed to the Wiki pages</li> |
 |SV Singh	| |
 |Stephy Yu| |
 |Danil Linkov| |
