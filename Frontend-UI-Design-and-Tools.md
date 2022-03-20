@@ -32,11 +32,11 @@ The font used in the frontend is the default MUI font.
 
 | normal |
 | - |
-| <img src="https://user-images.githubusercontent.com/23299540/159169498-398deeef-6e26-4ba6-a39b-e6b0f5c0e0a0.png" alt="drawing" width="400"/> |
+| <img src="https://user-images.githubusercontent.com/23299540/159169498-398deeef-6e26-4ba6-a39b-e6b0f5c0e0a0.png" alt="drawing" width="600"/> |
 
 | expanded |
 | - |
-| <img src="https://user-images.githubusercontent.com/23299540/159169496-b7f94b48-7da5-4e0c-a216-5ceffa8337b5.png" alt="drawing" width="400"/> |
+| <img src="https://user-images.githubusercontent.com/23299540/159169496-b7f94b48-7da5-4e0c-a216-5ceffa8337b5.png" alt="drawing" width="600"/> |
 
 Mobile Navigation
 
