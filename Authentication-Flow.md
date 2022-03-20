@@ -32,7 +32,7 @@ We are using the `AuthRoute` component (along with `<Outlet/>`) to display route
 
 ### HandlerInterceptor
 
-All requests made to the API are pre-handled in order to validate the JWT used to authenticate the request (except for POST api/users/login, since users do not have a JWT when hitting that endpoint; it is the one that generates and provides the JWT's). This is done in the ```interceptor.UserInterceptor``` class, which extends the Spring HandlerInterceptor. The token is taken from the request and validated in the ```JwtTokenUtil``` class, which parses the claims using a secret. If the token is rendered valid, then the client User ID is stored in the HTTP session and the request is passed on to the appropriate controller. 
+All requests made to the API are pre-handled in order to validate the JWT used to authenticate the request (except for **POST: api/users/login**, since users do not have a JWT when hitting that endpoint; it is the one that generates and provides the JWTs). This is done in the ```interceptor.UserInterceptor``` class, which extends Spring's HandlerInterceptor. The token is taken from the request and validated in the ```JwtTokenUtil``` class, which parses the claims using a secret. If the token is rendered valid, then the client User ID is stored in the HTTP session and the request is passed on to the appropriate controller. 
 
 ### Endpoints
 
