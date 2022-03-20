@@ -7,7 +7,7 @@ The structure of our frontend codebase, from a high-level view, is broken into 6
 ## Component Overviews
 
 ### API
-Our API folder contains the files needed to engage with the backend APIs. This includes APIs for loading the user's timetable, pairing with a buddy, and loading user information itself. 
+Our API folder contains the files needed to engage with the backend APIs. This includes APIs for loading the user's timetable, pairing with a buddy, and loading user information itself. Axios is utilised to help support this. 
 
 ### Assets
 Our assets file is designated for assets we had designed for our usage. This is primarily contained to the menu icons, but should there be more components that weren't already accessible through a library such as Material UI or otherwise, they would be created and stored there. 
@@ -18,9 +18,9 @@ Components are contained within the component subfolder. These components are th
 **Subfolders:**
 * Carousel
 * ChatBuddyDetail
-* Chatheader
-* Chatinput
-* Chatlist
+* ChatHeader
+* ChatInput
+* ChatList
 * CourseCard
 * DialoguesList
 * Example
@@ -47,4 +47,4 @@ Our pages are contained within a folder containing subfolders. This helps to bri
 * Routes
 
 ### Utils
-We have file for common/shared utils. Currently this is utilised by the util file for the time formatter, but in future cases, we might see other utils that require sharing across the project, such as 
+We have file for common/shared utils. Currently this is utilised by the util file for the time formatter, but in future cases, we might see other utils that require sharing across the project, such as text formatters.
