@@ -22,9 +22,9 @@ This page contains a information of each contributor contributions to this proje
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Arathi Biju| |
-|Thomas Holster| |
-|Do Hyun Lee| |
+|Flynn Fromont (lead)|<li>Setup group discord</li><li>Chaired full team meetings</li><li> Setup initial Backend Spring-boot project</li><li>Created the matchBuddy endpoint </li><li>Managed Pairing team issues</li><li> Created the course & student-course entities/table </li><li>Fixed swagger dependency issues</li><li> Created the method to create courses and population then with students when they add their calendar </li><li> Setup github actions for automatic build/test on build </li><li> Created mock data to load on server startup for demonstrations </li><li> Refactored and removed unused code </li><li>bug fixing and test creation mainly for PairingController & Course (timetable) integration tests </li><li>Created backend-devops wiki page</li><li>Performed demonstration to class</li> |
+|Raymond Li| |
+|Shreya Singaraju| |
 
 
 ### Messaging
