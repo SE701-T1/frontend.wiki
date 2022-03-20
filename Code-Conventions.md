@@ -10,7 +10,7 @@
 
 * We primarily use module.scss files for styling. 
 
-# Commenting 
+### Commenting 
 
 * Only comment where necessary.
 
