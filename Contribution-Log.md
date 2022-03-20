@@ -34,7 +34,7 @@ This page contains the information of each contributor contributions to this pro
 |Lilly Zhang (lead) | <li>Created loading component for the front end</li><li>Created pairing popup component for front end</li><li>Connected loading and pairing component together for full popup component</li><li>Connection of popup with the pairing page</li><li>Unit testing for loading and popup screen</li><li>Setup for common shared courses</li><li>Frontend Structure wiki page</li><li>Leading meetings</li> |
 |Kirsty Gong| <li>Created the profile badge for frontend</li><li>Created course card component for the pairing page </li><li>Created the pairing page and implemented the course selection function for pairing</li><li>Unit testing for frontend components</li><li>Connect pairing page to its require API</li><li>Contributed to the Wiki pages</li> |
 |SV Singh	| |
-|Stephy Yu| |
+|Stephy Yu|<li>Created MessageBubble component</li><li>Created ChatHeader component</li><li>Organised Chat Page</li><li>Unit Testing of created frontend components</li><li>Created Frontend Testing Infrastructure Wiki Page</li> |
 |Danil Linkov|<li>Material UI initial installation and set up for the project</li><li>Created ChatListItem and ChatList components</li><li>Created ChatInput component</li><li>Socket.io client installation and initial set up</li><li>Created Socket.io event listeners and broadcasters</li><li>Unit testing of created frontend components</li><li>Created Socket.io wiki page documentation</li>|
 |Cheng-Zhen Yang| |
 
