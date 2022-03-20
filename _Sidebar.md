@@ -21,6 +21,7 @@
 * [Code Conventions](https://github.com/SE701-T1/frontend/wiki/Code-Conventions)
 * [DevOps](https://github.com/SE701-T1/frontend/wiki/DevOps)
 * [Frontend Structure](https://github.com/SE701-T1/frontend/wiki/Frontend-Structure)
+* [Frontend UI Design and Tools](https://github.com/SE701-T1/frontend/wiki/Frontend-UI-Design-and-Tools)
 * [Backend Structure](https://github.com/SE701-T1/frontend/wiki/Backend-Structure)
 * [Backend APIs Endpoints](https://github.com/SE701-T1/frontend/wiki/Backend-Endpoints)
 * [Architecture Diagram](https://github.com/SE701-T1/frontend/wiki/Architecture-Diagram)
