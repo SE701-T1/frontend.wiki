@@ -16,7 +16,7 @@ This page contains the information of each contributor contributions to this pro
 |Eric Stuart (Lead)| <li> Setup swagger implementation for documenting endpoints</li><li> Setup Socket.IO library implementation and a basic event to test the implementation</li><li>Helped with setup of the communication data models</li> |
 |Pooja Patel| |
 |Nicholas Bates| |
-|Jenny (Tyler) Wang| |
+|Jenny (Tyler) Wang| | <li>Setup communication data models + database classes etc (helped by Eric)</li><li>Initial API specifications</li><li>Backend APIs wiki</li>
 
 ### Pairing
 
