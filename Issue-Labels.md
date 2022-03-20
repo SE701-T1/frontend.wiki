@@ -1,5 +1,3 @@
-# Issue Labels
-
 A custom labelling system was used during the development of this product, as opposed to the default labels provided by GitHub. This helped to promote collaboration in a large team because you have the ability to filter issues based on their labels.
 
 There were four label categories in total.
