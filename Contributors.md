@@ -4,6 +4,7 @@ This page contains information about all contributors of this project.
 
 | Name | GitHub Username | UPI | Specialization |
 | ---- | --------------- | --- | -------------- |
+| Jessica Fenwick (Lead) | [jessicafenwick](https://github.com/jessicafenwick) | jfen477 | Frontend |
 | Arathi Biju | [arathibiju](https://github.com/arathibiju) | abij996 | Frontend |
 | Thomas Holster| [ThomasHolsterUOA](https://github.com/ThomasHolsterUOA) | thol600| Backend |
 | Do Hyun Lee | [dlee432](https://github.com/dlee432) | dlee432 | Backend |
