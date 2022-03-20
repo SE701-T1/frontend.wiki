@@ -9,6 +9,7 @@
 **Project Details**
 
 * [Contributors](https://github.com/SE701-T1/frontend/wiki/Contributors)
+* [Contributor Log](https://github.com/SE701-T1/frontend/wiki/Contribution-Log)
 * [Meeting Minutes](https://github.com/SE701-T1/frontend/wiki/Meeting-Minutes)
 * [Wireframe Designs](https://github.com/SE701-T1/frontend/wiki/Wireframe-Designs)
 * [Future works](https://github.com/SE701-T1/frontend/wiki/Future-works)
