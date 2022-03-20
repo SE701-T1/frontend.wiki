@@ -4,7 +4,7 @@ This page contains the information of each contributor's contributions to this p
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Jess|<li>Tried leading timetable team</li><li>Tried making UI Designs for Timetable</li><li>Removed Timetable from timetable team issues</li>|
+|Jess|<li>Leading timetable team</li><li>Helped out in making UI Designs for Timetable</li><li>Presented</li>|
 |Arathi Biju|<li>Created UploadPage component on front-end</li><li>Created CoursesPageCard and BuddyCard component on front-end courses card</li><li>Implemented testing for UploadPage, CoursesPageCard and BuddyCard components</li><li>Linked timetable upload on frontend to backend endpoints</li><li>Fix uri encoding in backend endpoint</li><li>Contributing guidelines in front-end and back-end repo</li><li>Added wiki pages for Wireframe designs and MVP outline</li><li>Issue creation</li>
 |Thomas Holster|<li>Initial timetable endpoint</li><li>Unit testing for .ics parsing</li><li>Calendar url submission endpoint</li> |
 |Do Hyun Lee|<li>Implementation of initial .ics file parser</li><li>Testing for initial .ics file input parsing</li><li>Issue creation for timetable backend</li><li>Created Backend Structure Wiki</li>
