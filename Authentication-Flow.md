@@ -18,6 +18,9 @@ A subset of this process is illustrated using the diagram below.
 
 ## Implementation Details
 
+### Google Cloud Platform 
+To validate Google ID tokens you will need to use their API. To set up an account for this, see this page 
+
 ### AuthContextProvider
 
 The responsibility of `AuthContextProvider` is to ensure that only the authenticated users can get access to the restricted parts of the website. 
