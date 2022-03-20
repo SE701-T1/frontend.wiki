@@ -37,6 +37,7 @@ This page contains information about all contributors of this project.
 | Stephy Yu | [colaMeowSY](https://github.com/colaMeowSY) | yyu246 | Frontend |
 | Danil Linkov | [DanilLinkov](https://github.com/DanilLinkov) | dlin720| Frontend |
 | Cheng-Zhen Yang | [scorpionknifes](https://github.com/scorpionknifes) | cyan562| Frontend |
+| Lilly Zhang | [uoa-lzha989](https://github.com/uoa-lzha989) | lzha989| Frontend |
 
 
 
