@@ -1,4 +1,21 @@
 # Frontend
+The frontend DevOps uses Github Actions to provide continuous testing. When a pull request is made onto the ```main``` branch, the ```react_testing.yml``` file found in ``` .github/workflows/ ``` runs several jobs. A custom workflow was made to run the react tests. 
+
+## React Testing
+
+![image](https://user-images.githubusercontent.com/69571529/159143495-b401149e-cbc7-44f6-80fe-656764735475.png)
+
+
+This includes 
+- setting up NodeJS with the required version 16 
+- caching all node modules for efficiency 
+- checking out the repository to the current working directory 
+- installing all npm dependencies 
+- running the tests.  
+
+Jest was used for the majority of the tests, and there are tests for each react component. 
+
+A GitHub branch rule is set up which makes it so all tests must pass before a PR can be merged into the ```main``` branch. This makes it easy to identify and fix unwanted changes or bugs in the code before merging.
 
 # Backend
 For the backend DevOps, we used Github Actions (a Continuous Integration/Continuous Delivery tool) for automating the build and testing process for all pull requests that are made. What this simple setup allows is for us to see if there are any introduced changes that break the build or any of the tests by the pull request. Fixes can then be made which helps save time for both the reviewers and the contributor and the process is a helpful guarantee at limiting some of the types of bugs that break any tests or the build. 
