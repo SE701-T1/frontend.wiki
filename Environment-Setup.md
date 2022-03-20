@@ -22,7 +22,9 @@ REACT_APP_BACKEND_SOCKETIO=http://localhost:8081
 
 Per Google's developer terms of service, the Client ID should not be embedded in open source software. Hence the Client ID used to call Google's API in order to verify the Google ID token is set as an environment variable in the login endpoint. You must create a google account and get your client ID and set it as an environment variable. Here is how: 
 
-First, create your google account and then go to "APIs and services" > "Enabled APIs and services" > "Credentials"
+First, create your google account and then go to "APIs and services" > "Enabled APIs and services" > "Credentials" at https://console.cloud.google.com/.
+
+
 Take your client id here and copy it.
 
 ![image](https://user-images.githubusercontent.com/62087759/159154965-baf5b11d-c25c-4e9f-adaf-1768750a2c2e.png)
