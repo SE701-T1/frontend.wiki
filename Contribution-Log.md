@@ -1,0 +1,47 @@
+## Timetable
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Example|<li> Front end UI design - Landing page, homepage, and weather widget</li><li> Implemented the widgets dashboard (homepage)</li><li> Implemented persisted state to share data across components</li><li> Contributed in styling of the weather component (currently still incomplete) </li>|
+|Arathi Biju| |
+|Thomas Holster| |
+|Do Hyun Lee| |
+
+## Communication
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Flynn Fromont (Lead)| |
+|Raymond Li| |
+|Shreya Singaraju| |
+
+
+## Pairing
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Arathi Biju| |
+|Thomas Holster| |
+|Do Hyun Lee| |
+
+
+## Messaging
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Kirsty Gong| |
+|SV Singh	| |
+|Stephy Yu| |
+|Danil Linkov| |
+|Cheng-Zhen Yang| |
+
+
+## User
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Shrey Tailor (Lead)| |
+|Dhvani Shah| |
+|Jafar Maash| |
+|Yulia Pechorina| |
+
