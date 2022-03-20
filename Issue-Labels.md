@@ -42,14 +42,14 @@ Used if the issue must be resolved immediately, potentially because there is a b
 
 > These labels identify the team that owns this issue. Note that if your issue is general (e.g. relating to the wiki), you will not need to include this label.
 
-<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142699-0e49d82b-c2b3-41f8-ad42-7fdee42ac4ae.png">
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142699-0e49d82b-c2b3-41f8-ad42-7fdee42ac4ae.png"><br/>
 
-<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142701-37d780b1-5c25-48c7-8909-68b56231db1f.png">
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142701-37d780b1-5c25-48c7-8909-68b56231db1f.png"><br/>
 
-<img width="297" alt="image" src="https://user-images.githubusercontent.com/39754888/159142708-ca48f034-e9e7-462e-9951-356449f9a535.png">
+<img width="297" alt="image" src="https://user-images.githubusercontent.com/39754888/159142708-ca48f034-e9e7-462e-9951-356449f9a535.png"><br/>
 
-<img width="295" alt="image" src="https://user-images.githubusercontent.com/39754888/159142713-cd958ae1-ced6-42d5-a60a-17aa2a142899.png">
+<img width="295" alt="image" src="https://user-images.githubusercontent.com/39754888/159142713-cd958ae1-ced6-42d5-a60a-17aa2a142899.png"><br/>
 
-<img width="297" alt="image" src="https://user-images.githubusercontent.com/39754888/159142718-64c1b15e-c79b-4744-b918-c280aa5a24a4.png">
+<img width="297" alt="image" src="https://user-images.githubusercontent.com/39754888/159142718-64c1b15e-c79b-4744-b918-c280aa5a24a4.png"><br/>
 
 ## Status
