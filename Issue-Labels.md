@@ -51,3 +51,33 @@ Used if the issue must be resolved immediately, potentially because there is a b
 <img width="297" alt="image" src="https://user-images.githubusercontent.com/39754888/159142718-64c1b15e-c79b-4744-b918-c280aa5a24a4.png"><br/>
 
 ## Status
+
+> These labels describe the current status of the issue.
+
+<img width="294" alt="image" src="https://user-images.githubusercontent.com/39754888/159142742-fadd56f8-e0c7-4181-9f88-8c1a864299ba.png">
+
+Used if the issue was initially created but then decided that it would not be worked on. In this case, the reason for abandoning the issue should be noted in the comments for documentation purposes.
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142797-ed8fca83-45d2-4f37-be3f-974f85563c14.png">
+
+Used if the issue is available for someone to work on.
+
+<img width="297" alt="image" src="https://user-images.githubusercontent.com/39754888/159142805-c2e65f8e-1fd2-4db3-af7b-27a2e1f9df4f.png">
+
+Used if the issue cannot be worked on because it is blocked by another issue. In this case, you should comment on which issue it is blocked by.
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142834-efb2cc1e-12ac-4559-9875-ed0af3a2b577.png">
+
+Used if the issue is completed and linked to a pull request that has been merged.
+
+<img width="295" alt="image" src="https://user-images.githubusercontent.com/39754888/159142845-89ea92bf-d4ac-4c80-9965-c210649bf645.png">
+
+Used if the issue is currently being worked on by some developers.
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142857-9a102164-0e38-4a28-8032-116b5a06d66f.png">
+
+Used if the implementation is completed and the changes are currently being reviewed by someone. 
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/39754888/159142875-9f7bf643-ddfb-4e24-855b-6437689d2cc6.png">
+
+Used if the PR was performed and the implementation requires some changes, or if the issue is created but we need to include more details about the issue.
