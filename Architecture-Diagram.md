@@ -9,12 +9,12 @@ Handles all requests related to user information. Used by all services.
 # Timetable Service
 Handles all requests related to uploading and viewing courses and timetables. 
 
-![TimetableServiceDiagram (6)](https://user-images.githubusercontent.com/63990089/159148141-4dde9974-7f09-4491-9057-2b294e46a587.png)
+![TimetableServiceDiagram (4)](https://user-images.githubusercontent.com/63990089/159148711-a297a26b-cdd8-4595-bee7-f9d93271b161.png)
 # Pairing Service
 Handles all requests related to using timetable and courses to find and match buddies. 
 
-![PairingServiceDiagram (2)](https://user-images.githubusercontent.com/63990089/159148153-9563e762-42fa-48c7-84bd-b60cc30c3cae.png)
+![PairingServiceDiagram (4)](https://user-images.githubusercontent.com/63990089/159148653-08a64390-ad5f-489c-aca9-da0919f0d420.png)
 # Communication Service
 Handles all requests related to communicated with buddies. 
 
-![CommunicationServiceDiagram (1)](https://user-images.githubusercontent.com/63990089/159148163-22ff7225-5e04-4195-b786-a87cbc8c1f3a.png)
+![CommunicationServiceDiagram(4)](https://user-images.githubusercontent.com/63990089/159148698-2fea9bf9-fbf4-409a-83e8-d6a5e026ee1d.png)
