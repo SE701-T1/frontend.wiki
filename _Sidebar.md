@@ -5,6 +5,7 @@
 * [Code of Conduct](https://github.com/SE701-T1/frontend/wiki/Code-of-Conduct)
 * [License](https://github.com/SE701-T1/frontend/wiki/License)
 * [Issue Labels](https://github.com/SE701-T1/frontend/wiki/Issue-Labels)
+* [Environment Setp](https://github.com/SE701-T1/frontend/wiki/Environment-Setup)
 
 **Project Details**
 
