@@ -26,56 +26,56 @@ _Response Body:_ Array of Chats
 
 ## Timetable
 ### POST: /api/timetable/users/upload
-Upload a course timetable URL for the current table
-_Request Body:_ String containing URL to timetable
-_Response:_ 200 OK <br>
+Upload a course timetable URL for the current table <br>
+_Request Body:_ String containing URL to timetable  <br>
+_Response:_ 200 OK
 
 ### GET: /api/timetable/users/courses
-Gets the current user's courses
+Gets the current user's courses <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Courses taken by current User
 
 ### GET: /api/timetable/users/courses/{id}
-Gets the courses for a specified user id in path
+Gets the courses for a specified user id in path <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Courses taken by specified User
 
 ### GET: /api/timetable/course/{id}
-Get a course by specified course id in path
+Get a course by specified course id in path <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Course corresponding to specified id
 
 ## Users
 ### GET: /api/users
-Get the current User
+Get the current User <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Current User
 
 ### PUT: /api/users
-Update the pairingEnabled field in current User
-_Request Body:_ Boolean to set pairingEnabled to
+Update the pairingEnabled field in current User <br>
+_Request Body:_ Boolean to set pairingEnabled to <br>
 _Response:_ 200 OK <br>
 _Response Body:_ User with updated pairingEnabled value
 
 ### POST: /api/users/buddy/{id}
-Add a buddy with specified id in path, to current User
+Add a buddy with specified id in path, to current User <br>
 _Response:_ 200 OK <br>
 
 ### DELETE: /api/users/buddy/{id}
-Delete a buddy with specified id in path, to current User
+Delete a buddy with specified id in path, to current User <br>
 _Response:_ 200 OK <br>
 
 ### GET: /api/users/{id}
-Get a User with specified id in path
+Get a User with specified id in path <br>
 _Response:_ 200 OK <br>
 _Response Body:_ User corresponding to specified id
 
 ### GET: /api/users/login
-User logging in using Google
+User logging in using Google <br>
 _Response:_ 200 OK <br>
 
 ### GET: /api/users/buddy
-Gets a list of buddies of a User
+Gets a list of buddies of a User <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Users who are "buddies" to current User
 
