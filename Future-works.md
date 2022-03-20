@@ -5,6 +5,8 @@
 4. Create group chat for all users that takes the same paper. 
 5. Add front end display of timetable options (relies on 6. in backend additions)
 6. Use Google profile images
+7. Popup component for uploading class timetable to support timetable in background.
+8. Adding "no more buddies" state for pairing popup.
 
 # Possible Backend Additions:
 
