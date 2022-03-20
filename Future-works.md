@@ -9,4 +9,5 @@
 1. Endpoint implementation for search function in chat page.
 2. Endpoint implementation for users to unmatch, block or report buddies.
 3. Endpoint implementation to remove conversations.
+4. Update the Matching Buddy algorithm to perform matches based on how similar the courses are that are passed in (see issue #124 on backend)
 4. Add group chat options (would likely require the editing of some data models).
