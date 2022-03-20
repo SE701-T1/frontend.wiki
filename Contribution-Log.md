@@ -1,4 +1,6 @@
-## Timetable
+This page contains a information of each contributor contributions to this project.
+
+### Timetable
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
@@ -7,7 +9,7 @@
 |Thomas Holster| |
 |Do Hyun Lee| |
 
-## Communication
+### Communication
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
@@ -16,7 +18,7 @@
 |Shreya Singaraju| |
 
 
-## Pairing
+### Pairing
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
@@ -25,7 +27,7 @@
 |Do Hyun Lee| |
 
 
-## Messaging
+### Messaging
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
@@ -36,7 +38,7 @@
 |Cheng-Zhen Yang| |
 
 
-## User
+### User
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
