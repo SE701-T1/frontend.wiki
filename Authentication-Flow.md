@@ -32,4 +32,8 @@ We are using the `AuthRoute` component (along with `<Outlet/>`) to display route
 
 ### Endpoints
 
-[Add information about backend endpoints]
+GET /api/validate
+Authorization Header: token
+Response:
+204 No Content when token valid
+401 Unauthorized when token invalid
