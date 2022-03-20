@@ -36,23 +36,7 @@ This page contains the information of each contributor's contributions to this p
 |SV Singh	| |
 |Stephy Yu|<li>Created MessageBubble component</li><li>Created ChatHeader component</li><li>Organised Chat Page</li><li>Unit Testing of created frontend components</li><li>Created Frontend Testing Infrastructure Wiki Page</li> |
 |Danil Linkov|<li>Material UI initial installation and set up for the project</li><li>Created ChatListItem and ChatList components</li><li>Created ChatInput component</li><li>Socket.io client installation and initial set up</li><li>Created Socket.io event listeners and broadcasters</li><li>Unit testing of created frontend components</li><li>Created Socket.io wiki page documentation</li>|
-|Cheng-Zhen Yang|<li>Created the navigation component for frontend</li>
-<li>Created the chat detail component for frontend</li>
-<li>Created the chat context for the frontend</li>
-<li>Connect the pairing and popup to the backend for the frontend</li>
-<li>Connect the chat page to the backend for the frontend</li>
-<li>Refactor Socket IO context for the frontend</li>
-<li>Setup Navigation throughout pages for the frontend</li>
-<li>Fix Google OAuth2 connection with backend for the frontend</li>
-<li>Fix Socket IO connection with backend for the frontend</li>
-<li>Create getCourses and getCourse endpoint for the backend</li>
-<li>Create getChatList endpoint for the backend</li>
-<li>Create Message Repository for the backend</li>
-<li>Create CORS and CSRF config for the backend</li>
-<li>Connect Socket IO to spring-boot startup for the backend</li>
-<li>Refactor Buddies entity to support multiple buddies for the backend</li>
-<li>Refactor Endpoints to use Auth Interceptor for the backend</li>
-<li>Refactor Socket IO to use JWT token for the backend</li>|
+|Cheng-Zhen Yang|<li>Created the navigation component for frontend</li><li>Created the chat detail component for frontend</li><li>Created the chat context for the frontend</li><li>Connect the pairing and popup to the backend for the frontend</li><li>Connect the chat page to the backend for the frontend</li><li>Refactor Socket IO context for the frontend</li><li>Setup Navigation throughout pages for the frontend</li><li>Fix Google OAuth2 connection with backend for the frontend</li><li>Fix Socket IO connection with backend for the frontend</li><li>Create getCourses and getCourse endpoint for the backend</li><li>Create getChatList endpoint for the backend</li><li>Create Message Repository for the backend</li><li>Create CORS and CSRF config for the backend</li><li>Connect Socket IO to spring-boot startup for the backend</li><li>Refactor Buddies entity to support multiple buddies for the backend</li><li>Refactor Endpoints to use Auth Interceptor for the backend</li><li>Refactor Socket IO to use JWT token for the backend</li>|
 
 
 
