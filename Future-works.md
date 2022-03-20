@@ -3,6 +3,7 @@
 2. Allow users to unmatched, blocks or report their buddies.
 3. Allow users to remove conversations.
 4. Create group chat for all users that takes the same paper. 
+5. Add front end display of timetable options (relies on 6. in backend additions)
 
 # Possible Backend Additions:
 
@@ -11,3 +12,4 @@
 3. Endpoint implementation to remove conversations.
 4. Update the Matching Buddy algorithm to perform matches based on how similar the courses are that are passed in (see issue #124 on backend)
 4. Add group chat options (would likely require the editing of some data models).
+6. Add timetable options (ie class times, streams)
