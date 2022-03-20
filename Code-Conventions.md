@@ -15,15 +15,15 @@
 * Only comment where necessary.
 
 # Back End Code Conventions
-The Project follows the Default IDE code styling scheme of IntelliJ IDEA. More information on this can be found [here](https://www.jetbrains.com/help/idea/code-style-java.html). The project follows the Java code conventions created by Oracle; more detailed information is found [here](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf). Below is information pertaining to the most common conventions and choices made regarding to code styling.
+The Project follows the Default IDE code styling scheme of IntelliJ IDEA. More information on this can be found [here](https://www.jetbrains.com/help/idea/code-style-java.html). The project follows the Java code conventions created by Oracle; more detailed information is found [here](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf). Below is information pertaining to the most common conventions and choices made regarding code styling.
 
 ## Naming Conventions
 
-[Mention camel case ] regarding methods classes and stuff
+The naming conventions were the same as the Front End naming conventions described above.
 
 ## Indentation and Spacing
 
-Just mention default settings
+Indentation and spacing are as per the default IDE settings.
 
 ## Braces and Semicolons
 
