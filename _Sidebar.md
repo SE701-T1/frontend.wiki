@@ -4,6 +4,7 @@
 * [Contributing Guidelines](https://github.com/SE701-T1/frontend/wiki/Contributing-Guidelines)
 * [Code of Conduct](https://github.com/SE701-T1/frontend/wiki/Code-of-Conduct)
 * [License](https://github.com/SE701-T1/frontend/wiki/License)
+* [Issue Labels](https://github.com/SE701-T1/frontend/wiki/Issue-Labels)
 
 **Project Details**
 
