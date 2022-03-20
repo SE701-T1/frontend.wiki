@@ -6,7 +6,7 @@ This page contains the information of each contributor contributions to this pro
 |--------------------------|----------------------------------------------------------|
 |Example|<li> Front end UI design - Landing page, homepage, and weather widget</li><li> Implemented the widgets dashboard (homepage)</li><li> Implemented persisted state to share data across components</li><li> Contributed in styling of the weather component (currently still incomplete) </li>|
 |Arathi Biju|<li> Front end UI design - Upload page, courses card, and buddy card components</li><li> Implemented linking the front-end to back-end for timetable upload</li><li> Contributing guidelines in both repos</li>|
-|Thomas Holster| |
+|Thomas Holster|<li>Initial timetable endpoint</li><li>Unit testing for .ics parsing</li><li>Calendar url submission endpoint</li> |
 |Do Hyun Lee| |
 
 ### Communication
