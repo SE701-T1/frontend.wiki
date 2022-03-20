@@ -6,8 +6,8 @@ We are using Google OAuth to easily authenticate users into our application. Lis
 * If the credentials are successful, Google provides the application with an `id_token` which is a JWT token that identifies our user. 
 * Thereafter, this token is sent to the backend server, where we verify the authenticity of the JWT using the Google library.
   * If the token is invalid, it is discarded and an HTTP status code of 401 is returned.
-  * If the token is valid, further checks are done using the user's email address to ensure whether the user has logged in previously
-    * If no, then new resources are created for the user such as a new `User` entity instance.
+  * If the token is valid, further checks are done using the user's email address to check whether the user has logged in previously and is registered in the database.
+    * If the user has not been registered before in our database, then new resources are created for the user such as a new `User` entity instance.
     * Thereafter, a custom JWT is created by our system and returned back to the client, so it can be attached with the subsequent requests. An HTTP status code of 200 is returned.
 
 A subset of this process is illustrated using the diagram below.
