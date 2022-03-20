@@ -18,6 +18,7 @@
 
 **Implementation Details**
 
+* [Code Conventions](https://github.com/SE701-T1/frontend/wiki/Code-Conventions)
 * [DevOps](https://github.com/SE701-T1/frontend/wiki/DevOps)
 * [Frontend Structure](https://github.com/SE701-T1/frontend/wiki/Frontend-Structure)
 * [Backend APIs Endpoints](https://github.com/SE701-T1/frontend/wiki/Backend-Endpoints)
