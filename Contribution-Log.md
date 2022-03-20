@@ -15,7 +15,7 @@ This page contains the information of each contributor contributions to this pro
 |--------------------------|----------------------------------------------------------|
 |Eric Stuart (Lead)| <li> Setup swagger implementation for documenting endpoints</li><li> Setup Socket.IO library implementation and a basic event to test the implementation</li><li>Helped with setup of the communication data models</li><li>Small changes and additions to the future works and Socket.IO wiki pages</li> |
 |Pooja Patel|<li> Implement API specifications for Endpoints</li><li> Changing Swagger UI dependency from Spring-fox to Springdoc</li><li> Created common code conventions wiki</li>|
-|Nicholas Bates| |
+|Nicholas Bates| <li>Implement SocketIO events for sending and receiving user chat messages </li><li>Manage user subscriptions to live chat events</li><li>Remove unnecessary classes and other Socket related cleanup </li> |
 |Jenny (Tyler) Wang| <li>Setup communication data models + database classes etc (helped by Eric)</li><li>Initial API specifications/endpoint logic classes</li><li>Backend APIs wiki</li> |
 
 ### Pairing
