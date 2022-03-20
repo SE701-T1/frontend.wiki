@@ -1,6 +1,19 @@
 ## Setting up Google OAuth
 
-_Add steps here_
+1. We need to create an application in the Google Developer console. Open [Google Developer's Console](https://console.developers.google.com)
+2. Create a [new project.](https://console.cloud.google.com/projectcreate)
+3. Before you can access the Credentials, you will have to Configure the OAuth consent screen in the APIs & Services section.
+4. In the OAuth consent screen, select User Type as: External and click Create, Input your Application Name, User Support Email and Developer Contact information and click Save and Continue.
+5. Now you will have to select the scope of the project. Click on Add or Remove scopes and make sure there are selected and then click on Update and then Save and Continue.
+
+![image](https://user-images.githubusercontent.com/73872595/159158399-f643c287-ce43-48ee-819f-99f7c64945ab.png)
+
+6. Add any test users to the application who can log into the application while it is in the testing phase and click on Save and Continue.
+
+7. Check the Summary and click on Back to Dashboard.
+8. Now, Click on Create credentials > OAuth client ID.
+9. In the Create OAuth ID screen, select Application Type as: Web Application. In Authorized Javascript origins, add the address where you are going to use these services (eg: http://localhost:3000), same with Authorized redirect URIs (eg: http://localhost:3000) and click on create. 
+10. Note the client ID provided.
 
 ## Frontend
 
