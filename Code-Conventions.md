@@ -1,5 +1,8 @@
 # Front End Code Conventions
 
+### Formatting and Linting Conventions
+ESlint, along with prettier is installed in this project to enforce the formatting conventions. Installing the prettier and ESLint extensions in your IDE is highly recommended
+
 ### Naming Conventions
 
 * We use PascalCase in naming components and other files eg. MyComponent
@@ -12,7 +15,8 @@
 
 ### Commenting 
 
-* Only comment where necessary.
+* Use single line comments for inline commenting or for explaining a single line of code (leave a space after the //)
+* Use multi line comments for comments above function declarations and above components, at the top of the file or for having explanations longer than one line. Components must be commented above to describe how it can be used.
 
 # Back End Code Conventions
 The Project follows the Default IDE code styling scheme of IntelliJ IDEA. More information on this can be found [here](https://www.jetbrains.com/help/idea/code-style-java.html). The project follows the Java code conventions created by Oracle; more detailed information is found [here](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf). Below is information pertaining to the most common conventions and choices made regarding code styling.
