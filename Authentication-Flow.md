@@ -32,8 +32,8 @@ We are using the `AuthRoute` component (along with `<Outlet/>`) to display route
 
 ### Endpoints
 
-GET /api/validate
-Authorization Header: token
-Response:
-204 No Content when token valid
-401 Unauthorized when token invalid
+- **GET:/api/validate**
+  - Authorization Header: token
+  - Response
+    - 201 No Content: when the token is valid
+    - 401 Unauthorized: when the token is invalid
