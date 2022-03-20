@@ -35,7 +35,7 @@ This page contains the information of each contributor contributions to this pro
 |Kirsty Gong| <li>Created the profile badge for frontend</li><li>Created course card component for the pairing page </li><li>Created the pairing page and implemented the course selection function for pairing</li><li>Unit testing for frontend components</li><li>Connect pairing page to its require API</li><li>Contributed to the Wiki pages</li> |
 |SV Singh	| |
 |Stephy Yu| |
-|Danil Linkov| |
+|Danil Linkov|<li>Material UI initial installation and set up for the project</li><li>Created ChatListItem and ChatList components</li><li>Created ChatInput component</li><li>Socket.io client installation and initial set up</li><li>Created Socket.io event listeners and broadcasters</li><li>Unit testing of created frontend components</li><li>Created Socket.io wiki page documentation</li>|
 |Cheng-Zhen Yang| |
 
 
