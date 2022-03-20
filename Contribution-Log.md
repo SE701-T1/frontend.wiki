@@ -47,5 +47,5 @@ This page contains the information of each contributor contributions to this pro
 |Shrey Tailor (Lead)| |
 |Dhvani Shah| |
 |Jafar Maash| |
-|Yulia Pechorina| |
+|Yulia Pechorina|<li>Added CODEOWNERS for the backend repository</li><li>Added initial user backend setup - repository, service, controller</li><li>Added user endpoint to retrieve user by id</li><li>Added endpoint to enable/disable pairing for a user</li><li>Added endpoint to validate JWTs</li><li>Added buddy count to to User DTO</li>|
 
