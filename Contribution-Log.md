@@ -9,16 +9,16 @@ This page contains a information of each contributor contributions to this proje
 |Thomas Holster| |
 |Do Hyun Lee| |
 
-### Pairing
+### Communication
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Flynn Fromont (Lead)| <li>Setup group discord</li><li>Chaired full team meetings</li><li> Initial Backend project configuration</li><li>Creation the original addBuddy/removeBuddy/matchBuddy endpoints </li><li> implement the logic for the matchBuddy endpoint </li><li>Managed Pairing team issues</li><li> created the course & student-course entities and table </li><li>fixed swagger dependency issues</li><li> created the course population of students when they add their calendar </li><li> setup github actions for automatic build/test on build </li><li> created mock data to load on server startup for demonstrations </li><li> refactored and removed unused code </li><li>bug fixing and test creation mainly for PairingController & Course (timetable) integration tests </li><li>Created backend-devops wiki page</li><li>Performed demonstration to class</li> |
-|Raymond Li| |
-|Shreya Singaraju| |
+|Eric Stuart (Lead)| <li> Setup swagger implementation for documenting endpoints</li><li> Setup Socket.IO library implementation and a basic event to test the implementation</li><li>Helped with setup of the communication data models</li> |
+|Pooja Patel| |
+|Nicholas Bates| |
+|Jenny (Tyler) Wang| |
 
-
-### Communication
+### Pairing
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
