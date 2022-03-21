@@ -18,3 +18,4 @@
 6. Add group chat options (would likely require the editing of some data models).
 7. Add timetable options (ie class times, streams)
 8. Save a user's Google profile image URL on log in + endpoint to retrieve a user's image URL
+9. Add integration tests for SocketIO events
