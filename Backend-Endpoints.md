@@ -79,9 +79,10 @@ Gets a list of buddies of a User <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Users who are "buddies" to current User
 
-
-
-
+### GET: /api/users/buddy/course/{course_id}"
+Gets a list of buddies of a User from a given course <br>
+_Response:_ 200 OK <br>
+_Response Body:_ Array of Users who are "buddies" to current User from a given course
 
 
 
