@@ -30,6 +30,11 @@ Upload a course timetable URL for the current table <br>
 _Request Body:_ String containing URL to timetable  <br>
 _Response:_ 200 OK
 
+### POST: /api/timetable/users/upload/file
+Upload a course timetable .ics file for the current table <br>
+_Request Body:_ MultipartFile containing the .ics timetable file <br>
+_Response:_ 200 OK
+
 ### GET: /api/timetable/users/courses
 Gets the current user's courses <br>
 _Response:_ 200 OK <br>
