@@ -57,4 +57,4 @@ This page contains information about all contributors of this project.
 | ---- | --------------- | --- | -------------- |
 | Kimsong Lor | [kimslor](https://github.com/kimslor) | klor742 | Backend |
 | Yu Chen Dong | [yuchendong13](https://github.com/yuchendong13) | ydon461 | Frontend |
-
+| Hyung Park | [hpar461](https://github.com/hpar461) | hpar461 | Frontend |
