@@ -57,4 +57,5 @@ This page contains the information of each contributor's contributions to this p
 |--------------------------|----------------------------------------------------------|
 |Kimsong Lor| <li>Implemented endpoint to get buddies in a course</li><li>Implemented endpoint to upload timetable .ics file</li><li>Implement endpoint to delete conversation between users</li><li>Created issues for the backend repository</li><li>Updated the wiki with all relevant updates such as newly implemented endpoint</li>|
 |Yu Chen Dong| <li>Added submission button on upload timetable popup</li><li>Restricted file upload to .ics file</li><li>Restricted file upload to one file, new files will override</li><li>Did the app demo</li>|
-|Xiaoqi Chai| <li>Added “No more matches” in pairing popup</li><li>Added “No buddy found” notice</li><li>Added  Timetable Upload popup</li>
+|Xiaoqi Chai| <li>Added “No more matches” in pairing popup</li><li>Added “No buddy found” notice</li><li>Added  Timetable Upload popup</li>|
+|Christopher Alba| <li>Added search functionality for chat</li><li>Helped team members get started with issues and any technical difficulties they have</li><li>Organized team meetings and agendas</li><li>Helped people get setup with the repositories from team 1</li>|
