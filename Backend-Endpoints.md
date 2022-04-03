@@ -24,6 +24,10 @@ Gets an array of all the chatroom's associated with a given user <br>
 _Response_: 200 OK <br>
 _Response Body:_ Array of Chats
 
+### DELETE: /api/communication/messages/{id}
+Deletes all messages between the current user and the given user id <br>
+_Response:_ 200 OK <br>
+
 ## Timetable
 ### POST: /api/timetable/users/upload
 Upload a course timetable URL for the current table <br>
