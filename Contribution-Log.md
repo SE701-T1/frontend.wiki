@@ -49,3 +49,10 @@ This page contains the information of each contributor's contributions to this p
 |Jafar Maash|<li>Implemented login endpoint in backend for users to sign in with google in order to register on the app</li><li>Implemented HandlerInterceptor to pre-handle HTTP requests and authenticate them before carrying out operations</li><li>Implemented backend token logic</li><li>Implemented retrieval of users by ID in database</li><li>Initialised creation of the backend README</li>|
 |Yulia Pechorina|<li>Added CODEOWNERS for the backend repository</li><li>Implemented initial user backend setup - repository, service, controller</li><li>Implemented user endpoint to retrieve user by id</li><li>Implemented endpoint to enable/disable pairing for a user</li><li>Implemented endpoint to validate JWTs</li><li>Added buddy count to to User DTO</li>|
 
+
+
+### Team 5
+
+| Name                     | Contributions                                            |
+|--------------------------|----------------------------------------------------------|
+|Kimsong Lor| <li>Implemented endpoint to get buddies in a course (PR #136)</li><li>Implemented endpoint to upload timetable .ics file (PR #141)</li><li>Implement endpoint to delete conversation between users (PR #157)</li>|
