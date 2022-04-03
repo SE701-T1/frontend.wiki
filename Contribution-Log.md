@@ -56,3 +56,4 @@ This page contains the information of each contributor's contributions to this p
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
 |Kimsong Lor| <li>Implemented endpoint to get buddies in a course</li><li>Implemented endpoint to upload timetable .ics file</li><li>Implement endpoint to delete conversation between users</li><li>Created issues for the backend repository</li><li>Updated the wiki with all relevant updates such as newly implemented endpoint</li>|
+|Yu Chen Dong| <li>Added submission button on upload timetable popup</li><li>Restricted file upload to .ics file</li><li>Restricted file upload to one file, new files will override</li><li>Did the app demo</li>|
