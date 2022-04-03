@@ -55,4 +55,4 @@ This page contains the information of each contributor's contributions to this p
 
 | Name                     | Contributions                                            |
 |--------------------------|----------------------------------------------------------|
-|Kimsong Lor| <li>Implemented endpoint to get buddies in a course (PR #136)</li><li>Implemented endpoint to upload timetable .ics file (PR #141)</li><li>Implement endpoint to delete conversation between users (PR #157)</li>|
+|Kimsong Lor| <li>Implemented endpoint to get buddies in a course</li><li>Implemented endpoint to upload timetable .ics file</li><li>Implement endpoint to delete conversation between users</li><li>Created issues for the backend repository</li><li>Updated the wiki with all relevant updates such as newly implemented endpoint</li>|
