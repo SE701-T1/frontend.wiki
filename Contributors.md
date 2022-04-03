@@ -51,3 +51,9 @@ This page contains information about all contributors of this project.
 | Jafar Maash | [jafarmaash](https://github.com/jafarmaash) | jmaa831 | Backend |
 | Yulia Pechorina | [uoa-ypec413](https://github.com/uoa-ypec413) | ypec413| Backend |
 
+**Team 5**
+
+| Name | GitHub Username | UPI | Specialization |
+| ---- | --------------- | --- | -------------- |
+| Kimsong Lor | [kimslor](https://github.com/kimslor) | klor742 | Backend |
+
