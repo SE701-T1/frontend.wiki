@@ -62,4 +62,4 @@ This page contains information about all contributors of this project.
 | Christopher Alba | [christopher-alba](https://github.com/christopher-alba) | calb200 | Frontend |
 | Minxing Miao | [AlexMiao7](https://github.com/AlexMiao7) | mmia899 | Backend |
 | Trinh Vo | [Tvo465](https://github.com/Tvo465) | tvo465| Frontend |
-| Dave Shin | [hiin3d55](https://github.com/hiin3d55) | jshi911| Backend|
+| Dave Shin | [hiin3d55](https://github.com/hiin3d55) | jshi911| Backend |
