@@ -61,3 +61,4 @@ This page contains information about all contributors of this project.
 | Xiaoqi Chai | [Xiaoqi510](https://github.com/Xiaoqi510) | xcha618 | Frontend |
 | Christopher Alba | [christopher-alba](https://github.com/christopher-alba) | calb200 | Frontend |
 | Minxing Miao | [AlexMiao7](https://github.com/AlexMiao7) | mmia899 | Backend |
+| Trinh Vo | [Tvo465](https://github.com/Tvo465) | tvo465| Frontend |
