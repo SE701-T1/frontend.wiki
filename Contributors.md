@@ -60,3 +60,4 @@ This page contains information about all contributors of this project.
 | Hyung Park | [hpar461](https://github.com/hpar461) | hpar461 | Frontend |
 | Xiaoqi Chai | [Xiaoqi510](https://github.com/Xiaoqi510) | xcha618 | Frontend |
 | Christopher Alba | [christopher-alba](https://github.com/christopher-alba) | calb200 | Frontend |
+| Minxing Miao | [AlexMiao7](https://github.com/AlexMiao7) | mmia899 | Backend |
