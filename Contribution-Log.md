@@ -60,3 +60,4 @@ This page contains the information of each contributor's contributions to this p
 |Xiaoqi Chai| <li>Added “No more matches” in pairing popup</li><li>Added “No buddy found” notice</li><li>Added  Timetable Upload popup</li>|
 |Christopher Alba| <li>Added search functionality for chat</li><li>Helped team members get started with issues and any technical difficulties they have</li><li>Organized team meetings and agendas</li><li>Helped people get setup with the repositories from team 1</li>|
 |Hyung Park| <li>Added "No buddy found" notice in pairing page when no buddy was found for pairing.</li><li>Fixed the gap between course cards being clickable and thus incrementing the selected course card.</li>|
+|Mining Miao| <li>implemented endpoint for search function in chat page</li><li>Added unit test for search function endpoint</li><li>Reviewed, and approved PRs</li><li>Created issues for the backend repository</li>|
