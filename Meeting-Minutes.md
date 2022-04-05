@@ -756,7 +756,7 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 
 **Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
 
-**Apologies:** Dave
+**Apologies:** Dave, Ethan
 
 **📃 Agenda**
 
@@ -794,7 +794,7 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 
 **Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
 
-**Apologies:** Dave
+**Apologies:** Dave, Ethan
 
 **📃 Agenda**
 
