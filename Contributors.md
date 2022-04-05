@@ -66,4 +66,4 @@ This page contains information about all contributors of this project.
 | Qunzhi Zhou | [qzho236](https://github.com/qzho236) | qzho236 | Frontend |
 | Adam Ross | [R055A](https://github.com/R055A) | aros341 | Backend |
 |Ethan Mitchell | [ThatRandomCoderNZ](https://github.com/ThatRandomCoderNZ) | emit272 |  Backend |
-|Jiayang Li | [miller](https://github.com/miller) | ljia817 |  Backend |
+|Jiayang Li | [ljymiller](https://github.com/ljymiller) | ljia817 |  Backend |
