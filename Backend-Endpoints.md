@@ -54,6 +54,10 @@ Get a course by specified course id in path <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Course corresponding to specified id
 
+### DELETE: /api/timetable/course/{id}
+Delete a course by specified course id in path, for current user to withdraw from course <br>
+_Response:_ 200 OK <br>
+
 ## Users
 ### GET: /api/users
 Get the current User <br>
@@ -93,10 +97,19 @@ Gets a list of buddies of a User from a given course <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Users who are "buddies" to current User from a given course
 
+### POST: /api/users/block/{id}
+Add a blocked user with specified id in path, blocked by current User <br>
+_Response:_ 200 OK <br>
+
+### GET: /api/users/block
+Gets a list of users blocked by current User <br>
+_Response:_ 200 OK <br>
+_Response Body:_ Array of Users who are "blocked" by current User
+
 ### DELETE: /api/users/unblock/{id}
 Unblocks an existing blocked user <br>
 _Response:_ 200 OK <br>
 
-
-
-
+### POST: /api/users/report/{id}
+Add a reported user with specified id in path, reported by current User <br>
+_Response:_ 200 OK <br>
