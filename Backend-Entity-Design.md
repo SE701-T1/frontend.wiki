@@ -38,8 +38,8 @@ A list of entities for the backend database to store the data. Note: These data 
 | USER_REPORTER_ID | Long |
 | USER_REPORTED_ID | Long |
 | REPORT_INFO | String |
-| IS_REPORT_READ | boolean |
-| IS_REPORT_RESOLVED | boolean |
+| IS_REPORT_READ | Boolean |
+| IS_REPORT_RESOLVED | Boolean |
 # Message
 [Message] entity describe a message that is sent in the chat channel between two users. Each [message] record in the database contains a unique id, a sender’s id, a receiver’s id and its time, content and a Boolean whether the message has been read or not.
 | Attribute  | Type |
