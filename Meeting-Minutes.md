@@ -754,9 +754,9 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 
 **Time:** 19:00
 
-**Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen, Ethan
+**Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
 
-**Apologies:** Dave
+**Apologies:** Dave, Ethan
 
 **📃 Agenda**
 
