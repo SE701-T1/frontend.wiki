@@ -752,6 +752,8 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 
 # 🗓️ 31 March (Everyone)
 
+**Time:** 19:00
+
 **Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
 
 **Apologies:** Dave
@@ -787,6 +789,8 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 - Continue to work on issues	
 
 # 🗓️ 3 April (Everyone)
+
+**Time:** 17:00
 
 **Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
 
