@@ -750,8 +750,6 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 - Exporting meeting minutes into wiki (Shrey)
 - Issue template + PR template (Shrey)
 
-
-
 # 🗓️ 31 March (Everyone)
 
 **Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
@@ -783,8 +781,17 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 * Planned out presentation powerpoint together to set up basic structure
   * Decided to work on it in our own time
 
-
 **💻 Action Points**
 
 - Work on powerpoint presentation - in the shared drive
 - Continue to work on issues	
+
+# 🗓️ 3 April (Everyone)
+
+**Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
+
+**Apologies:** Dave
+
+**📃 Agenda**
+
+* Presenting the demonstration on Monday the 4th April
