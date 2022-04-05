@@ -62,5 +62,5 @@ This page contains the information of each contributor's contributions to this p
 |Hyung Park| <li>Added "No buddy found" notice in pairing page when no buddy was found for pairing.</li><li>Fixed the gap between course cards being clickable and thus incrementing the selected course card.</li>|
 |Mining Miao| <li>Implemented endpoint for search function in chat page</li><li>Added unit test for search function endpoint</li><li>Reviewed, and approved PRs</li><li>Created issues for the backend repository</li>|
 |Trinh Vo| <li>Added styles to the timetable upload page</li><li>Reviewed and approved pull requests</li>|
-|Dave Shin| <li>Implemented the endpoint for unblocking users</li><li>Added tests for testing blocking and unblocking of users</li><li>Reviewed, commented and approved pull requests</li>|<li>Created issues for the backend repository</li><li>Contributed towards the wiki</li>
+|Dave Shin| <li>Implemented the endpoint for unblocking users</li><li>Added tests for testing blocking and unblocking of users</li><li>Reviewed, commented and approved pull requests</li><li>Created issues for the backend repository</li><li>Contributed towards the wiki</li>
 |Qunzhi Zhou| <li>Added styling to the courses page card component</li><li>Linked the file input on the frontend to API endpoint on click of submit button</li>|
