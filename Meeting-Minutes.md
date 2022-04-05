@@ -779,6 +779,7 @@ Example of a possible leadership structure. It could potentially be tweaked to h
   * Have one person from frontend do entire demo
   * Backend contribution can be shown in the overview 
   * Overview of frontend + backend, then demo covers combination of both
+  * Miller to do introductory slides and Yu Chen to do app demo
 * Planned out presentation powerpoint together to set up basic structure
   * Decided to work on it in our own time
 
