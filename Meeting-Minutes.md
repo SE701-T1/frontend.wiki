@@ -755,6 +755,7 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 # 🗓️ 31 March (Everyone)
 
 **Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
+
 **Apologies:** Dave
 
 **📃 Agenda**
