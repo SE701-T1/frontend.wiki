@@ -65,3 +65,4 @@ This page contains information about all contributors of this project.
 | Dave Shin | [hiin3d55](https://github.com/hiin3d55) | jshi911| Backend |
 | Qunzhi Zhou | [qzho236](https://github.com/qzho236) | qzho236 | Frontend |
 | Adam Ross | [R055A](https://github.com/R055A) | aros341 | Backend |
+|Ethan Mitchell | [ThatRandomCoderNZ](https://github.com/ThatRandomCoderNZ) | emit272 |  Backend |
