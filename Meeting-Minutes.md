@@ -749,3 +749,40 @@ Example of a possible leadership structure. It could potentially be tweaked to h
 - Create the issue labels (Shrey)
 - Exporting meeting minutes into wiki (Shrey)
 - Issue template + PR template (Shrey)
+
+
+
+# 🗓️ 31 March (Everyone)
+
+**Present:** Chris, Kimsong, Miller, Minxing, Adam, Trinh, Xiaoqi, Yu Chen
+**Apologies:** Dave
+
+**📃 Agenda**
+
+* Discuss and catch up between frontend and backend teams
+
+**🖋️ Meeting Minutes**
+
+* Waiting on backend issue #52 to be merged for frontend team
+* Do some TDD - write some test cases for frontend
+* Backend test cases could do with a little more
+* Aim for 80% code coverage with test cases
+* Search functionality is front end based
+* Add notification system for chat - issue exists in backend but not frontend (not yet implemented, low priority)
+* No other issues between frontend and backend other than #52
+* Project demo - briefly demonstrate new functionalities and improvements added in A2
+  * Backend improvements can still be discussed even if it doesn’t show in frontend
+* Issue of showing specific buddies in the backend complete but not sure what it achieves
+  * in presentation: some features that have been implemented for group chat functionality but due to time constraints, we weren’t able to complete it.
+* Presentation:
+  * Have one person from frontend do entire demo
+  * Backend contribution can be shown in the overview 
+  * Overview of frontend + backend, then demo covers combination of both
+* Planned out presentation powerpoint together to set up basic structure
+  * Decided to work on it in our own time
+
+
+**💻 Action Points**
+
+- Work on powerpoint presentation - in the shared drive
+- Continue to work on issues	
