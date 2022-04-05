@@ -106,7 +106,7 @@ Gets a list of users blocked by current User <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Users who are "blocked" by current User
 
-### DELETE: /api/users/unblock/{id}
+### DELETE: /api/users/block/{id}
 Unblocks an existing blocked user <br>
 _Response:_ 200 OK <br>
 
