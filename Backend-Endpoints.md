@@ -93,7 +93,9 @@ Gets a list of buddies of a User from a given course <br>
 _Response:_ 200 OK <br>
 _Response Body:_ Array of Users who are "buddies" to current User from a given course
 
-
+### DELETE: /api/users/unblock/{id}
+Unblocks an existing blocked user <br>
+_Response:_ 200 OK <br>
 
 
 
